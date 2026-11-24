@@ -38,7 +38,7 @@ ENGINE_WEIGHTS: dict[str, float] = {
 
     # Bloque E — Géneros y ratings
     'discogs_styles':      0.0,
-    'rating_curator':      0.15,
+    'rating_curator':      0.0,
     'critical_dissonance': 0.0,
     'decade_explorer':     0.12,
     'country_affinity':    0.10,
@@ -60,9 +60,9 @@ ENGINE_WEIGHTS: dict[str, float] = {
 # Número de recomendaciones finales por usuario
 TOP_N_RECOMMENDATIONS = 60
 
-# Penalizar artistas que el usuario ya conoce un poco
-# (más de este nº de scrobbles → excluir directamente)
-MAX_KNOWN_SCROBBLES = 5
+# Excluir artistas que el usuario ya ha escuchado al menos una vez.
+# cnt > MAX_KNOWN_SCROBBLES → excluir. Con 0, cualquier scrobble = conocido.
+MAX_KNOWN_SCROBBLES = 0
 
 # Ventana temporal para "trending" (en segundos)
 TRENDING_WINDOW_SECS = 28 * 24 * 3600  # 4 semanas
@@ -72,3 +72,6 @@ GROUP_CONSENSUS_MIN_USERS = 5
 
 # Umbrales de afinidad de género (peso mínimo para considerar)
 GENRE_MIN_WEIGHT = 0.3
+
+# Valores de sello que no representan un sello real
+INVALID_LABELS = {'[no label]', '[No Label]', 'no label', 'No Label', 'Self-Released', 'self-released'}

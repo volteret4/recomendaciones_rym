@@ -9,137 +9,137 @@
   "genre_distribution": [
     {
       "genre": "electronic",
-      "weight": 0.0492,
-      "score": 10590
+      "weight": 0.043,
+      "score": 11284
     },
     {
       "genre": "rock",
-      "weight": 0.0287,
-      "score": 6187
+      "weight": 0.0245,
+      "score": 6431
     },
     {
       "genre": "experimental",
-      "weight": 0.0278,
+      "weight": 0.0228,
       "score": 5985
     },
     {
       "genre": "ambient",
-      "weight": 0.0242,
-      "score": 5213
+      "weight": 0.0217,
+      "score": 5709
     },
     {
       "genre": "indie",
-      "weight": 0.0207,
-      "score": 4448
+      "weight": 0.0203,
+      "score": 5325
+    },
+    {
+      "genre": "seen live",
+      "weight": 0.0193,
+      "score": 5070
+    },
+    {
+      "genre": "expérimental",
+      "weight": 0.0181,
+      "score": 4759
     },
     {
       "genre": "indie rock",
-      "weight": 0.0195,
+      "weight": 0.016,
       "score": 4205
     },
     {
       "genre": "jazz",
-      "weight": 0.0184,
-      "score": 3964
+      "weight": 0.016,
+      "score": 4204
     },
     {
       "genre": "pop",
-      "weight": 0.0178,
-      "score": 3821
+      "weight": 0.0149,
+      "score": 3904
     },
     {
       "genre": "alternative rock",
-      "weight": 0.0162,
-      "score": 3488
-    },
-    {
-      "genre": "electronica",
-      "weight": 0.0147,
-      "score": 3155
+      "weight": 0.0134,
+      "score": 3512
     },
     {
       "genre": "techno",
-      "weight": 0.0138,
-      "score": 2978
+      "weight": 0.0128,
+      "score": 3366
     },
     {
       "genre": "alternative",
-      "weight": 0.0126,
-      "score": 2702
+      "weight": 0.0128,
+      "score": 3358
+    },
+    {
+      "genre": "electronica",
+      "weight": 0.012,
+      "score": 3155
     },
     {
       "genre": "soul",
-      "weight": 0.0124,
-      "score": 2675
+      "weight": 0.0108,
+      "score": 2841
     },
     {
       "genre": "funk",
-      "weight": 0.0116,
-      "score": 2496
-    },
-    {
-      "genre": "post-rock",
-      "weight": 0.0112,
-      "score": 2414
-    },
-    {
-      "genre": "instrumental",
-      "weight": 0.011,
-      "score": 2372
+      "weight": 0.0106,
+      "score": 2781
     },
     {
       "genre": "psychedelic",
-      "weight": 0.0107,
-      "score": 2305
+      "weight": 0.0105,
+      "score": 2758
     },
     {
-      "genre": "hip hop",
-      "weight": 0.0106,
-      "score": 2280
+      "genre": "post-rock",
+      "weight": 0.01,
+      "score": 2625
     },
     {
-      "genre": "post-punk",
-      "weight": 0.0106,
-      "score": 2280
+      "genre": "instrumental",
+      "weight": 0.0097,
+      "score": 2556
     },
     {
-      "genre": "shoegaze",
-      "weight": 0.0103,
-      "score": 2224
+      "genre": "idm",
+      "weight": 0.0094,
+      "score": 2460
     }
   ],
   "decade_distribution": [
     {
-      "decade": "Pre-60s",
-      "weight": 0.6034
-    },
-    {
       "decade": "2010s",
-      "weight": 0.1573
+      "weight": 0.272
     },
     {
       "decade": "2020s",
-      "weight": 0.0916
+      "weight": 0.2323
+    },
+    {
+      "decade": "Pre-60s",
+      "weight": 0.1934
     },
     {
       "decade": "2000s",
-      "weight": 0.0777
+      "weight": 0.1373
     },
     {
       "decade": "1990s",
-      "weight": 0.0442
-    },
-    {
-      "decade": "1980s",
-      "weight": 0.0143
+      "weight": 0.0913
     },
     {
       "decade": "1970s",
-      "weight": 0.0107
+      "weight": 0.0332
+    },
+    {
+      "decade": "1980s",
+      "weight": 0.0301
     },
     {
       "decade": "1960s",
-      "weight": 0.0008
+      "weight": 0.0104
     }
   ],
   "country_distribution": [
@@ -149,7 +149,7 @@
     },
     {
       "country": "GB",
-      "weight": 0.2815
+      "weight": 0.2816
     },
     {
       "country": "ES",
@@ -161,7 +161,7 @@
     },
     {
       "country": "DE",
-      "weight": 0.0405
+      "weight": 0.0404
     },
     {
       "country": "FR",
@@ -186,19 +186,14 @@
   ],
   "top_labels": [
     {
-      "label": "[no label]",
-      "artists": 57,
-      "scrobbles": 580
-    },
-    {
       "label": "Columbia",
-      "artists": 44,
-      "scrobbles": 570
+      "artists": 45,
+      "scrobbles": 572
     },
     {
       "label": "Warp",
       "artists": 26,
-      "scrobbles": 671
+      "scrobbles": 672
     },
     {
       "label": "Warner Bros. Records",
@@ -212,23 +207,23 @@
     },
     {
       "label": "Virgin",
+      "artists": 22,
+      "scrobbles": 230
+    },
+    {
+      "label": "4AD",
       "artists": 21,
-      "scrobbles": 227
+      "scrobbles": 426
     },
     {
       "label": "Blue Note",
       "artists": 21,
-      "scrobbles": 125
-    },
-    {
-      "label": "4AD",
-      "artists": 20,
-      "scrobbles": 415
+      "scrobbles": 127
     },
     {
       "label": "Domino",
       "artists": 20,
-      "scrobbles": 278
+      "scrobbles": 287
     },
     {
       "label": "Island",
@@ -259,6 +254,11 @@
       "label": "Epic",
       "artists": 15,
       "scrobbles": 109
+    },
+    {
+      "label": "Ninja Tune",
+      "artists": 14,
+      "scrobbles": 401
     }
   ],
   "musical_twin": "Nubis84",
@@ -507,5 +507,5 @@
       "scrobbles_since": 3
     }
   ],
-  "generated_at": "2026-03-19T14:52:21.209241Z"
+  "generated_at": "2026-03-19T18:18:21.416089Z"
 }

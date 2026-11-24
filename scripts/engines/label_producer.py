@@ -7,6 +7,7 @@ import math
 import json
 from collections import defaultdict
 from .base import RecommendationEngine, EngineResult
+from scripts.utils.constants import INVALID_LABELS
 
 
 class LabelCuratorEngine(RecommendationEngine):
@@ -28,7 +29,7 @@ class LabelCuratorEngine(RecommendationEngine):
             row = self.conn.execute(
                 'SELECT label, artist_id FROM albums WHERE id = ?', (album_id,)
             ).fetchone()
-            if row and row['label']:
+            if row and row['label'] and row['label'] not in INVALID_LABELS:
                 label_scores[row['label']] += math.log1p(cnt)
                 label_artist_ids[row['label']].add(row['artist_id'])
 

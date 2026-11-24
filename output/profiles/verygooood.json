@@ -9,191 +9,186 @@
   "genre_distribution": [
     {
       "genre": "rock",
-      "weight": 0.0354,
-      "score": 29260
+      "weight": 0.0336,
+      "score": 30183
     },
     {
       "genre": "indie",
-      "weight": 0.0312,
-      "score": 25785
-    },
-    {
-      "genre": "indie rock",
       "weight": 0.0296,
-      "score": 24433
+      "score": 26611
     },
     {
       "genre": "alternative",
-      "weight": 0.0273,
-      "score": 22540
+      "weight": 0.0274,
+      "score": 24631
+    },
+    {
+      "genre": "indie rock",
+      "weight": 0.0272,
+      "score": 24433
     },
     {
       "genre": "alternative rock",
-      "weight": 0.0246,
-      "score": 20297
+      "weight": 0.0235,
+      "score": 21110
     },
     {
       "genre": "pop",
-      "weight": 0.0242,
-      "score": 20010
+      "weight": 0.0224,
+      "score": 20097
     },
     {
       "genre": "electronic",
-      "weight": 0.0218,
-      "score": 18016
+      "weight": 0.0202,
+      "score": 18144
     },
     {
       "genre": "hip hop",
-      "weight": 0.0209,
+      "weight": 0.0192,
       "score": 17279
     },
     {
       "genre": "shoegaze",
-      "weight": 0.0201,
-      "score": 16638
+      "weight": 0.0187,
+      "score": 16776
     },
     {
       "genre": "dream pop",
-      "weight": 0.0178,
+      "weight": 0.0164,
       "score": 14706
     },
     {
       "genre": "experimental",
-      "weight": 0.0147,
+      "weight": 0.0135,
       "score": 12143
     },
     {
       "genre": "post-punk",
-      "weight": 0.0145,
-      "score": 11996
+      "weight": 0.0134,
+      "score": 12015
     },
     {
       "genre": "noise pop",
-      "weight": 0.0131,
+      "weight": 0.012,
       "score": 10825
     },
     {
       "genre": "singer-songwriter",
-      "weight": 0.0124,
+      "weight": 0.0114,
       "score": 10286
     },
     {
+      "genre": "hip-hop",
+      "weight": 0.0107,
+      "score": 9588
+    },
+    {
       "genre": "electronica",
-      "weight": 0.0111,
+      "weight": 0.0102,
       "score": 9158
     },
     {
       "genre": "female vocalists",
-      "weight": 0.011,
+      "weight": 0.0102,
       "score": 9127
     },
     {
-      "genre": "experimental hip hop",
-      "weight": 0.0103,
-      "score": 8478
-    },
-    {
-      "genre": "indie pop",
-      "weight": 0.0102,
-      "score": 8470
-    },
-    {
-      "genre": "latin",
-      "weight": 0.0101,
-      "score": 8315
-    },
-    {
-      "genre": "pop rock",
+      "genre": "dream-pop",
       "weight": 0.01,
-      "score": 8237
+      "score": 8959
+    },
+    {
+      "genre": "indie-rock",
+      "weight": 0.0099,
+      "score": 8907
+    },
+    {
+      "genre": "experimental hip hop",
+      "weight": 0.0094,
+      "score": 8478
     }
   ],
   "decade_distribution": [
     {
       "decade": "Pre-60s",
-      "weight": 0.746
+      "weight": 0.4767
     },
     {
       "decade": "2010s",
-      "weight": 0.094
-    },
-    {
-      "decade": "2000s",
-      "weight": 0.0732
+      "weight": 0.162
     },
     {
       "decade": "1990s",
-      "weight": 0.0513
+      "weight": 0.1283
+    },
+    {
+      "decade": "2000s",
+      "weight": 0.1181
     },
     {
       "decade": "2020s",
-      "weight": 0.0213
+      "weight": 0.0491
     },
     {
       "decade": "1980s",
-      "weight": 0.0108
+      "weight": 0.0319
     },
     {
       "decade": "1970s",
-      "weight": 0.0029
+      "weight": 0.031
     },
     {
       "decade": "1960s",
-      "weight": 0.0005
+      "weight": 0.0029
     }
   ],
   "country_distribution": [
     {
       "country": "US",
-      "weight": 0.4354
+      "weight": 0.44
     },
     {
       "country": "GB",
-      "weight": 0.2833
+      "weight": 0.2814
     },
     {
       "country": "MX",
-      "weight": 0.0497
+      "weight": 0.0492
     },
     {
       "country": "AU",
-      "weight": 0.0452
+      "weight": 0.0448
     },
     {
       "country": "KR",
-      "weight": 0.0418
+      "weight": 0.0413
     },
     {
       "country": "JP",
-      "weight": 0.0359
+      "weight": 0.0356
     },
     {
       "country": "IE",
-      "weight": 0.032
+      "weight": 0.0317
     },
     {
       "country": "NL",
-      "weight": 0.0298
+      "weight": 0.0295
     },
     {
       "country": "CA",
-      "weight": 0.0256
+      "weight": 0.0253
     },
     {
       "country": "AR",
-      "weight": 0.0214
+      "weight": 0.0211
     }
   ],
   "top_labels": [
     {
-      "label": "[no label]",
-      "artists": 49,
-      "scrobbles": 1771
-    },
-    {
       "label": "Columbia",
       "artists": 45,
-      "scrobbles": 1533
+      "scrobbles": 1535
     },
     {
       "label": "RCA",
@@ -213,7 +208,7 @@
     {
       "label": "Virgin",
       "artists": 21,
-      "scrobbles": 191
+      "scrobbles": 276
     },
     {
       "label": "4AD",
@@ -233,7 +228,7 @@
     {
       "label": "Interscope Records",
       "artists": 17,
-      "scrobbles": 63
+      "scrobbles": 67
     },
     {
       "label": "Rough Trade",
@@ -259,6 +254,11 @@
       "label": "Island",
       "artists": 13,
       "scrobbles": 1604
+    },
+    {
+      "label": "Domino",
+      "artists": 13,
+      "scrobbles": 157
     }
   ],
   "musical_twin": "Rocky_stereo",
@@ -386,5 +386,5 @@
     }
   ],
   "recent_discoveries": [],
-  "generated_at": "2026-03-19T14:52:23.695975Z"
+  "generated_at": "2026-03-19T18:18:24.450220Z"
 }

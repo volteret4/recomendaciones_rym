@@ -9,137 +9,137 @@
   "genre_distribution": [
     {
       "genre": "rock",
-      "weight": 0.0472,
-      "score": 14718
+      "weight": 0.044,
+      "score": 14767
     },
     {
       "genre": "indie rock",
-      "weight": 0.0299,
+      "weight": 0.0278,
       "score": 9333
     },
     {
       "genre": "indie",
-      "weight": 0.0253,
-      "score": 7876
+      "weight": 0.0241,
+      "score": 8092
     },
     {
       "genre": "latin",
-      "weight": 0.0241,
-      "score": 7526
-    },
-    {
-      "genre": "dream pop",
-      "weight": 0.022,
-      "score": 6874
+      "weight": 0.0224,
+      "score": 7534
     },
     {
       "genre": "shoegaze",
-      "weight": 0.0215,
-      "score": 6715
+      "weight": 0.0206,
+      "score": 6910
+    },
+    {
+      "genre": "dream pop",
+      "weight": 0.0205,
+      "score": 6874
     },
     {
       "genre": "classic rock",
-      "weight": 0.0186,
-      "score": 5801
+      "weight": 0.0174,
+      "score": 5850
     },
     {
       "genre": "pop",
-      "weight": 0.0185,
-      "score": 5770
+      "weight": 0.0173,
+      "score": 5806
     },
     {
       "genre": "alternative rock",
-      "weight": 0.0178,
-      "score": 5559
+      "weight": 0.0166,
+      "score": 5567
     },
     {
       "genre": "psychedelic rock",
-      "weight": 0.0165,
+      "weight": 0.0153,
       "score": 5131
     },
     {
+      "genre": "alternative",
+      "weight": 0.0153,
+      "score": 5127
+    },
+    {
       "genre": "psychedelic",
-      "weight": 0.0161,
-      "score": 5011
+      "weight": 0.0151,
+      "score": 5057
     },
     {
       "genre": "progressive rock",
-      "weight": 0.0161,
+      "weight": 0.0149,
       "score": 5007
     },
     {
       "genre": "post-punk",
-      "weight": 0.0151,
-      "score": 4695
+      "weight": 0.014,
+      "score": 4696
     },
     {
       "genre": "indie pop",
-      "weight": 0.0151,
+      "weight": 0.014,
       "score": 4693
     },
     {
       "genre": "art rock",
-      "weight": 0.0146,
+      "weight": 0.0136,
       "score": 4562
     },
     {
       "genre": "blues rock",
-      "weight": 0.0136,
+      "weight": 0.0126,
       "score": 4236
     },
     {
-      "genre": "alternative",
-      "weight": 0.0136,
-      "score": 4229
-    },
-    {
       "genre": "new wave",
-      "weight": 0.0132,
+      "weight": 0.0122,
       "score": 4107
     },
     {
       "genre": "pop rock",
-      "weight": 0.0117,
+      "weight": 0.0109,
       "score": 3659
     },
     {
       "genre": "experimental rock",
-      "weight": 0.0117,
+      "weight": 0.0109,
       "score": 3652
     }
   ],
   "decade_distribution": [
     {
       "decade": "Pre-60s",
-      "weight": 0.631
+      "weight": 0.4099
     },
     {
       "decade": "2010s",
-      "weight": 0.1158
+      "weight": 0.1536
     },
     {
       "decade": "1990s",
-      "weight": 0.0859
-    },
-    {
-      "decade": "2000s",
-      "weight": 0.0669
+      "weight": 0.1429
     },
     {
       "decade": "2020s",
-      "weight": 0.0629
+      "weight": 0.0936
+    },
+    {
+      "decade": "2000s",
+      "weight": 0.0904
     },
     {
       "decade": "1980s",
-      "weight": 0.0221
+      "weight": 0.0465
     },
     {
       "decade": "1970s",
-      "weight": 0.0094
+      "weight": 0.0399
     },
     {
       "decade": "1960s",
-      "weight": 0.0059
+      "weight": 0.0233
     }
   ],
   "country_distribution": [
@@ -149,15 +149,15 @@
     },
     {
       "country": "GB",
-      "weight": 0.2209
+      "weight": 0.2214
     },
     {
       "country": "AR",
-      "weight": 0.1086
+      "weight": 0.1085
     },
     {
       "country": "PR",
-      "weight": 0.0886
+      "weight": 0.0885
     },
     {
       "country": "PE",
@@ -173,7 +173,7 @@
     },
     {
       "country": "CL",
-      "weight": 0.0273
+      "weight": 0.0272
     },
     {
       "country": "CA",
@@ -186,14 +186,9 @@
   ],
   "top_labels": [
     {
-      "label": "[no label]",
-      "artists": 126,
-      "scrobbles": 1990
-    },
-    {
       "label": "Columbia",
-      "artists": 53,
-      "scrobbles": 748
+      "artists": 54,
+      "scrobbles": 752
     },
     {
       "label": "Sony Music",
@@ -218,7 +213,7 @@
     {
       "label": "4AD",
       "artists": 18,
-      "scrobbles": 647
+      "scrobbles": 648
     },
     {
       "label": "Atlantic",
@@ -248,7 +243,7 @@
     {
       "label": "Domino",
       "artists": 14,
-      "scrobbles": 161
+      "scrobbles": 223
     },
     {
       "label": "Interscope Records",
@@ -259,6 +254,11 @@
       "label": "Fania",
       "artists": 12,
       "scrobbles": 496
+    },
+    {
+      "label": "Rough Trade",
+      "artists": 12,
+      "scrobbles": 459
     }
   ],
   "musical_twin": "alberto_gu",
@@ -507,5 +507,5 @@
       "scrobbles_since": 1
     }
   ],
-  "generated_at": "2026-03-19T14:52:19.792357Z"
+  "generated_at": "2026-03-19T18:18:19.499457Z"
 }

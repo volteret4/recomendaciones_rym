@@ -1,36 +1,48 @@
 import {
-  state, goHome, setTab,
-  BLOCKS, ENGINE_BLOCK,
+  state, goHome,
+  ENGINE_BLOCK, BLOCK_COLOR,
   userColor, userInitials,
   getApp,
 } from '../app.js';
-import { renderArtistCard, initCardEventListeners } from '../components/artist-card.js';
+import { renderArtistCard } from '../components/artist-card.js';
+import { openPanel, closePanel } from '../components/detail-panel.js';
 
 export function renderRecommendations() {
-  const { user, data, tab } = state;
-  const recs  = data.recommendations;
-  const app   = getApp();
+  const { user, data } = state;
+  const recs = data.recommendations?.recommendations ?? [];
+  const app  = getApp();
 
   app.innerHTML = `
     <div class="recs-page">
       ${renderTopbar(user)}
-      ${renderTabbar(recs, tab)}
       <main class="recs-content" id="recs-content">
-        ${renderContent(recs, tab)}
+        ${recs.length
+          ? `<div class="cards-grid">${recs.map((r, i) => renderArtistCard(r, i)).join('')}</div>`
+          : renderNoData()}
       </main>
     </div>`;
 
-  // Eventos de tabs
-  app.querySelectorAll('.tab-btn').forEach(btn => {
-    btn.addEventListener('click', () => setTab(btn.dataset.tab));
-  });
-
-  // Evento del botón volver
   app.querySelector('#btn-back')?.addEventListener('click', () => goHome());
 
-  // Toggle de explicaciones largas
-  const content = document.getElementById('recs-content');
-  if (content) initCardEventListeners(content);
+  document.getElementById('recs-content').addEventListener('click', e => {
+    const card = e.target.closest('.artist-card[data-idx]');
+    if (card) openPanel(recs[+card.dataset.idx]);
+  });
+
+  // Panel overlay & aside viven fuera de #app para no ser reemplazados
+  if (!document.getElementById('panel-overlay')) {
+    const overlay = document.createElement('div');
+    overlay.id = 'panel-overlay';
+    overlay.className = 'panel-overlay';
+    overlay.addEventListener('click', closePanel);
+    document.body.appendChild(overlay);
+
+    const panel = document.createElement('aside');
+    panel.id = 'detail-panel';
+    panel.className = 'detail-panel';
+    panel.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(panel);
+  }
 }
 
 // ── Topbar ────────────────────────────────────────────────────
@@ -50,43 +62,6 @@ function renderTopbar(username) {
     </header>`;
 }
 
-// ── Tab bar ───────────────────────────────────────────────────
-function renderTabbar(recs, activeTab) {
-  const allRecs = recs?.recommendations ?? [];
-
-  const tabs = BLOCKS.map(block => {
-    const count = block.id === 'todo'
-      ? allRecs.length
-      : allRecs.filter(r => recsInBlock(r, block.id)).length;
-
-    const isActive = activeTab === block.id;
-    return `
-      <button class="tab-btn${isActive ? ' active' : ''}"
-        data-tab="${block.id}"
-        style="--tab-color:${block.color}">
-        <span class="tab-dot"></span>
-        ${block.label}
-        ${count > 0 ? `<span class="tab-count">${count}</span>` : ''}
-      </button>`;
-  });
-
-  return `<nav class="tabbar">${tabs.join('')}</nav>`;
-}
-
-// ── Contenido central ─────────────────────────────────────────
-function renderContent(recs, tab) {
-  if (!recs) return renderNoData();
-
-  const all = recs.recommendations ?? [];
-  const filtered = tab === 'todo'
-    ? all
-    : all.filter(r => recsInBlock(r, tab));
-
-  if (!filtered.length) return renderEmptyBlock(tab);
-
-  return `<div class="cards-grid">${filtered.map((r, i) => renderArtistCard(r, i)).join('')}</div>`;
-}
-
 function renderNoData() {
   return `
     <div class="no-data">
@@ -98,25 +73,4 @@ function renderNoData() {
         Los JSONs se guardarán en <code>output/recommendations/</code>
       </p>
     </div>`;
-}
-
-function renderEmptyBlock(tab) {
-  const block = BLOCKS.find(b => b.id === tab);
-  return `
-    <div class="no-data">
-      <div class="no-data-icon">—</div>
-      <h2>Sin recomendaciones en este bloque</h2>
-      <p style="color:var(--muted);font-size:0.85rem">
-        Los motores de <strong>${block?.label ?? tab}</strong> no generaron candidatos,<br>
-        o aún no están implementados.
-      </p>
-    </div>`;
-}
-
-// ── Helpers ───────────────────────────────────────────────────
-/** Devuelve true si alguno de los motores de una recomendación pertenece al bloque dado. */
-function recsInBlock(rec, blockId) {
-  return Object.keys(rec.engines ?? {}).some(
-    engineId => ENGINE_BLOCK[engineId] === blockId
-  );
 }

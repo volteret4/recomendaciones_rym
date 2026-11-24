@@ -9,151 +9,151 @@
   "genre_distribution": [
     {
       "genre": "rock",
-      "weight": 0.0739,
-      "score": 79352
+      "weight": 0.0691,
+      "score": 81138
     },
     {
       "genre": "metal",
-      "weight": 0.0504,
-      "score": 54096
+      "weight": 0.0461,
+      "score": 54167
     },
     {
       "genre": "progressive rock",
-      "weight": 0.0445,
+      "weight": 0.0407,
       "score": 47762
     },
     {
       "genre": "alternative rock",
-      "weight": 0.0338,
-      "score": 36284
+      "weight": 0.0309,
+      "score": 36286
     },
     {
       "genre": "hard rock",
-      "weight": 0.0297,
+      "weight": 0.0271,
       "score": 31832
     },
     {
       "genre": "heavy metal",
-      "weight": 0.0268,
-      "score": 28723
+      "weight": 0.0248,
+      "score": 29142
     },
     {
       "genre": "progressive metal",
-      "weight": 0.0258,
+      "weight": 0.0235,
       "score": 27643
     },
     {
       "genre": "classic rock",
       "weight": 0.0208,
-      "score": 22281
-    },
-    {
-      "genre": "art rock",
-      "weight": 0.0203,
-      "score": 21743
-    },
-    {
-      "genre": "progressive",
-      "weight": 0.0197,
-      "score": 21193
+      "score": 24459
     },
     {
       "genre": "alternative",
-      "weight": 0.0193,
-      "score": 20683
+      "weight": 0.0203,
+      "score": 23832
+    },
+    {
+      "genre": "progressive",
+      "weight": 0.0198,
+      "score": 23301
+    },
+    {
+      "genre": "art rock",
+      "weight": 0.0185,
+      "score": 21743
     },
     {
       "genre": "pop rock",
-      "weight": 0.0174,
+      "weight": 0.0159,
       "score": 18643
     },
     {
       "genre": "alternative metal",
-      "weight": 0.0169,
+      "weight": 0.0155,
       "score": 18161
     },
     {
       "genre": "spanish",
-      "weight": 0.015,
-      "score": 16047
+      "weight": 0.0141,
+      "score": 16529
+    },
+    {
+      "genre": "progressive-rock",
+      "weight": 0.0126,
+      "score": 14807
     },
     {
       "genre": "pop",
-      "weight": 0.0124,
-      "score": 13320
+      "weight": 0.0114,
+      "score": 13351
     },
     {
       "genre": "electronic",
-      "weight": 0.0112,
-      "score": 12026
+      "weight": 0.0103,
+      "score": 12068
     },
     {
       "genre": "psychedelic rock",
-      "weight": 0.0112,
+      "weight": 0.0102,
       "score": 12001
     },
     {
+      "genre": "hard-rock",
+      "weight": 0.0096,
+      "score": 11236
+    },
+    {
       "genre": "post-punk",
-      "weight": 0.0094,
-      "score": 10089
-    },
-    {
-      "genre": "experimental",
-      "weight": 0.0092,
-      "score": 9882
-    },
-    {
-      "genre": "death metal",
-      "weight": 0.009,
-      "score": 9699
+      "weight": 0.0087,
+      "score": 10202
     }
   ],
   "decade_distribution": [
     {
       "decade": "Pre-60s",
-      "weight": 0.6096
-    },
-    {
-      "decade": "2010s",
-      "weight": 0.1034
-    },
-    {
-      "decade": "2000s",
-      "weight": 0.0953
+      "weight": 0.3929
     },
     {
       "decade": "1990s",
-      "weight": 0.0877
+      "weight": 0.1518
     },
     {
-      "decade": "2020s",
-      "weight": 0.0438
+      "decade": "2010s",
+      "weight": 0.1349
+    },
+    {
+      "decade": "2000s",
+      "weight": 0.1318
     },
     {
       "decade": "1980s",
-      "weight": 0.0383
+      "weight": 0.0781
+    },
+    {
+      "decade": "2020s",
+      "weight": 0.0619
     },
     {
       "decade": "1970s",
-      "weight": 0.0212
+      "weight": 0.0446
     },
     {
       "decade": "1960s",
-      "weight": 0.0006
+      "weight": 0.004
     }
   ],
   "country_distribution": [
     {
       "country": "US",
-      "weight": 0.3159
+      "weight": 0.3158
     },
     {
       "country": "GB",
-      "weight": 0.2433
+      "weight": 0.2434
     },
     {
       "country": "ES",
-      "weight": 0.2071
+      "weight": 0.207
     },
     {
       "country": "SE",
@@ -185,11 +185,6 @@
     }
   ],
   "top_labels": [
-    {
-      "label": "[no label]",
-      "artists": 200,
-      "scrobbles": 3213
-    },
     {
       "label": "Nuclear Blast",
       "artists": 82,
@@ -259,6 +254,11 @@
       "label": "Capitol Records",
       "artists": 32,
       "scrobbles": 938
+    },
+    {
+      "label": "Mercury Records",
+      "artists": 30,
+      "scrobbles": 1138
     }
   ],
   "musical_twin": "Nubis84",
@@ -507,5 +507,5 @@
       "scrobbles_since": 11
     }
   ],
-  "generated_at": "2026-03-19T14:52:18.307637Z"
+  "generated_at": "2026-03-19T18:18:17.644994Z"
 }

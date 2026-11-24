@@ -9,137 +9,137 @@
   "genre_distribution": [
     {
       "genre": "rock",
-      "weight": 0.047,
-      "score": 67921
+      "weight": 0.0438,
+      "score": 68383
     },
     {
       "genre": "metal",
-      "weight": 0.0354,
-      "score": 51172
+      "weight": 0.0331,
+      "score": 51656
     },
     {
       "genre": "electronic",
-      "weight": 0.0291,
-      "score": 42068
+      "weight": 0.0273,
+      "score": 42657
     },
     {
       "genre": "heavy metal",
-      "weight": 0.0287,
-      "score": 41434
+      "weight": 0.0273,
+      "score": 42548
     },
     {
       "genre": "punk",
-      "weight": 0.026,
-      "score": 37504
+      "weight": 0.024,
+      "score": 37506
     },
     {
       "genre": "alternative rock",
-      "weight": 0.0255,
-      "score": 36897
+      "weight": 0.0236,
+      "score": 36900
     },
     {
       "genre": "post-punk",
-      "weight": 0.0229,
-      "score": 33114
+      "weight": 0.0215,
+      "score": 33562
     },
     {
       "genre": "indie rock",
-      "weight": 0.0228,
+      "weight": 0.0212,
       "score": 33017
     },
     {
       "genre": "hard rock",
-      "weight": 0.0217,
+      "weight": 0.0201,
       "score": 31367
     },
     {
       "genre": "punk rock",
-      "weight": 0.0179,
+      "weight": 0.0166,
       "score": 25882
     },
     {
       "genre": "indie",
-      "weight": 0.0164,
-      "score": 23708
+      "weight": 0.0162,
+      "score": 25264
     },
     {
       "genre": "alternative",
       "weight": 0.0158,
-      "score": 22829
+      "score": 24695
     },
     {
       "genre": "power metal",
-      "weight": 0.0124,
+      "weight": 0.0115,
       "score": 17936
     },
     {
       "genre": "synth-pop",
-      "weight": 0.0119,
-      "score": 17178
+      "weight": 0.011,
+      "score": 17230
     },
     {
       "genre": "new wave",
-      "weight": 0.0116,
+      "weight": 0.0107,
       "score": 16717
     },
     {
       "genre": "speed metal",
-      "weight": 0.0101,
+      "weight": 0.0094,
       "score": 14608
     },
     {
       "genre": "hardcore punk",
-      "weight": 0.0098,
+      "weight": 0.0091,
       "score": 14223
     },
     {
       "genre": "experimental",
-      "weight": 0.0093,
+      "weight": 0.0086,
       "score": 13424
     },
     {
       "genre": "classic rock",
-      "weight": 0.0092,
-      "score": 13232
+      "weight": 0.0085,
+      "score": 13266
     },
     {
-      "genre": "post-hardcore",
-      "weight": 0.0089,
-      "score": 12905
+      "genre": "seen live",
+      "weight": 0.0084,
+      "score": 13184
     }
   ],
   "decade_distribution": [
     {
       "decade": "Pre-60s",
-      "weight": 0.5929
+      "weight": 0.4372
     },
     {
       "decade": "2010s",
-      "weight": 0.1518
+      "weight": 0.1933
     },
     {
       "decade": "2000s",
-      "weight": 0.1227
-    },
-    {
-      "decade": "2020s",
-      "weight": 0.0521
+      "weight": 0.1558
     },
     {
       "decade": "1990s",
-      "weight": 0.05
+      "weight": 0.077
+    },
+    {
+      "decade": "2020s",
+      "weight": 0.0656
     },
     {
       "decade": "1980s",
-      "weight": 0.0278
+      "weight": 0.0534
     },
     {
       "decade": "1970s",
-      "weight": 0.0025
+      "weight": 0.0165
     },
     {
       "decade": "1960s",
-      "weight": 0.0002
+      "weight": 0.0012
     }
   ],
   "country_distribution": [
@@ -186,14 +186,9 @@
   ],
   "top_labels": [
     {
-      "label": "[no label]",
-      "artists": 435,
-      "scrobbles": 4501
-    },
-    {
       "label": "Columbia",
       "artists": 108,
-      "scrobbles": 2678
+      "scrobbles": 2694
     },
     {
       "label": "Nuclear Blast",
@@ -259,6 +254,11 @@
       "label": "Relapse Records",
       "artists": 50,
       "scrobbles": 878
+    },
+    {
+      "label": "4AD",
+      "artists": 49,
+      "scrobbles": 1386
     }
   ],
   "musical_twin": "Nubis84",
@@ -507,5 +507,5 @@
       "scrobbles_since": 4
     }
   ],
-  "generated_at": "2026-03-19T14:52:22.181321Z"
+  "generated_at": "2026-03-19T18:18:22.534678Z"
 }

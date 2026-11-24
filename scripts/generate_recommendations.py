@@ -22,16 +22,17 @@ SCRIPTS_DIR = str(Path(__file__).resolve().parent)
 sys.path     = [p for p in sys.path if p != SCRIPTS_DIR]
 sys.path.insert(0, str(ROOT))
 
-from scripts.utils.db       import get_connection, get_all_users, get_user_artist_counts, get_user_album_counts, get_artist_info, get_artist_genres_bulk, get_best_album_for_artist
+from scripts.utils.db       import get_connection, get_all_users, get_user_artist_counts, get_user_album_counts, get_artist_info, get_artist_genres_bulk, get_best_album_for_artist, get_user_first_listens
 from scripts.utils.scoring  import build_similarity_matrix, combine_engine_scores, score_to_category
 from scripts.utils.constants import ENGINE_WEIGHTS, TOP_N_RECOMMENDATIONS
 
-from scripts.engines.collaborative  import CollabDirectEngine, MusicalTwinEngine, AntiBubbleEngine, GroupConsensusEngine
-from scripts.engines.genre_bridge   import GenreBridgeEngine, DecadeExplorerEngine, CountryAffinityEngine
-from scripts.engines.trending       import TrendingGroupEngine
-from scripts.engines.discography    import DeepDiscographyEngine
-from scripts.engines.label_producer import LabelCuratorEngine, SharedProducersEngine
-from scripts.engines.ratings        import RatingCuratorEngine
+from scripts.engines.collaborative    import CollabDirectEngine, MusicalTwinEngine, AntiBubbleEngine, GroupConsensusEngine
+from scripts.engines.genre_bridge     import GenreBridgeEngine, DecadeExplorerEngine, CountryAffinityEngine
+from scripts.engines.trending         import TrendingGroupEngine
+from scripts.engines.discography      import DeepDiscographyEngine
+from scripts.engines.label_producer   import LabelCuratorEngine, SharedProducersEngine
+from scripts.engines.ratings          import RatingCuratorEngine
+from scripts.engines.discovery_chains import DiscoveryChainEngine, TasteInheritanceEngine, SyncListenEngine
 
 from scripts.precompute.user_profiles import compute_profile
 
@@ -51,6 +52,9 @@ PHASE1_ENGINES = [
     LabelCuratorEngine,
     SharedProducersEngine,
     RatingCuratorEngine,
+    DiscoveryChainEngine,
+    TasteInheritanceEngine,
+    SyncListenEngine,
 ]
 
 
@@ -78,12 +82,18 @@ def build_context(conn, users: list[tuple[int, str]]) -> dict:
     artist_genres = get_artist_genres_bulk(conn)
     print(f'  → Géneros cargados en {time.time()-t2:.1f}s')
 
+    print('Cargando primeras escuchas por usuario…')
+    t3 = time.time()
+    user_first_listens = get_user_first_listens(conn, users)
+    print(f'  → Primeras escuchas cargadas en {time.time()-t3:.1f}s')
+
     return {
-        'users':             users,
-        'user_artists':      user_artists,
-        'user_album_counts': user_album_counts,
-        'user_similarity':   user_similarity,
-        'artist_genres':     artist_genres,
+        'users':              users,
+        'user_artists':       user_artists,
+        'user_album_counts':  user_album_counts,
+        'user_similarity':    user_similarity,
+        'artist_genres':      artist_genres,
+        'user_first_listens': user_first_listens,
     }
 
 
@@ -161,7 +171,7 @@ def build_recommendation_entry(rank: int, item: dict, conn, context: dict, targe
             'country':        artist['country'],
             'formed_year':    artist['formed_year'],
             'genres':         genres,
-            'cover_url':      artist['img_url'],
+            'cover_url':      artist['img_url'] or artist['img_lastfm'] or artist['img_spotify'] or artist['img_discogs'],
             'spotify_url':    artist['spotify_url'],
             'youtube_url':    artist['youtube_url'],
             'lastfm_url':     artist['lastfm_url'],
@@ -193,13 +203,22 @@ def generate_for_user(conn, username: str, user_id: int, context: dict, top_n: i
     combined = combine_engine_scores(engine_results, ENGINE_WEIGHTS, top_n=top_n)
 
     # 3. Construir entradas de recomendación
+    # Deduplicar por nombre de artista: la BD puede tener el mismo artista
+    # con múltiples IDs; el pipeline ya eligió el de mayor score (combined está
+    # ordenado por score desc), así que nos quedamos con el primero que aparezca.
+    seen_artist_names: set[str] = set()
     recommendations = []
     rank = 1
     for item in combined:
         entry = build_recommendation_entry(rank, item, conn, context, username)
-        if entry:
-            recommendations.append(entry)
-            rank += 1
+        if not entry:
+            continue
+        name_key = entry['artist']['name'].strip().lower()
+        if name_key in seen_artist_names:
+            continue
+        seen_artist_names.add(name_key)
+        recommendations.append(entry)
+        rank += 1
 
     # 4. Stats de motores
     engine_stats = {

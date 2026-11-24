@@ -9,137 +9,137 @@
   "genre_distribution": [
     {
       "genre": "pop",
-      "weight": 0.0594,
-      "score": 72974
+      "weight": 0.0548,
+      "score": 73027
     },
     {
       "genre": "electronic",
-      "weight": 0.0273,
-      "score": 33590
+      "weight": 0.0252,
+      "score": 33624
     },
     {
       "genre": "singer-songwriter",
-      "weight": 0.0255,
+      "weight": 0.0235,
       "score": 31374
     },
     {
       "genre": "art pop",
-      "weight": 0.0248,
+      "weight": 0.0229,
       "score": 30504
     },
     {
       "genre": "latin",
-      "weight": 0.0232,
-      "score": 28481
+      "weight": 0.0214,
+      "score": 28534
     },
     {
       "genre": "hip hop",
-      "weight": 0.0211,
+      "weight": 0.0194,
       "score": 25877
     },
     {
       "genre": "rock",
-      "weight": 0.0208,
-      "score": 25531
+      "weight": 0.0192,
+      "score": 25600
     },
     {
       "genre": "indie",
-      "weight": 0.017,
-      "score": 20837
+      "weight": 0.016,
+      "score": 21300
     },
     {
       "genre": "female vocalists",
-      "weight": 0.0168,
+      "weight": 0.0155,
       "score": 20637
     },
     {
+      "genre": "alternative",
+      "weight": 0.0155,
+      "score": 20627
+    },
+    {
       "genre": "indie pop",
-      "weight": 0.0164,
+      "weight": 0.0151,
       "score": 20136
     },
     {
       "genre": "dance",
-      "weight": 0.016,
-      "score": 19607
-    },
-    {
-      "genre": "alternative",
-      "weight": 0.0152,
-      "score": 18625
+      "weight": 0.0147,
+      "score": 19608
     },
     {
       "genre": "pop rock",
-      "weight": 0.0148,
+      "weight": 0.0136,
       "score": 18140
     },
     {
       "genre": "synth-pop",
-      "weight": 0.0147,
+      "weight": 0.0136,
       "score": 18111
     },
     {
       "genre": "experimental",
-      "weight": 0.0147,
+      "weight": 0.0135,
       "score": 18001
     },
     {
       "genre": "electropop",
-      "weight": 0.0139,
+      "weight": 0.0128,
       "score": 17118
     },
     {
       "genre": "electronica",
-      "weight": 0.0134,
+      "weight": 0.0123,
       "score": 16442
     },
     {
       "genre": "alternative pop",
-      "weight": 0.0132,
+      "weight": 0.0122,
       "score": 16195
     },
     {
-      "genre": "ambient",
-      "weight": 0.0119,
-      "score": 14650
+      "genre": "post-rock",
+      "weight": 0.0112,
+      "score": 14944
     },
     {
-      "genre": "alternative rock",
-      "weight": 0.0119,
-      "score": 14573
+      "genre": "ambient",
+      "weight": 0.0111,
+      "score": 14806
     }
   ],
   "decade_distribution": [
     {
       "decade": "Pre-60s",
-      "weight": 0.5895
+      "weight": 0.3565
     },
     {
       "decade": "2020s",
-      "weight": 0.143
+      "weight": 0.2354
     },
     {
       "decade": "2010s",
-      "weight": 0.1404
+      "weight": 0.2071
     },
     {
       "decade": "1990s",
-      "weight": 0.0488
+      "weight": 0.0773
     },
     {
       "decade": "2000s",
-      "weight": 0.0435
+      "weight": 0.0562
     },
     {
       "decade": "1980s",
-      "weight": 0.0232
+      "weight": 0.0439
     },
     {
       "decade": "1970s",
-      "weight": 0.0095
+      "weight": 0.016
     },
     {
       "decade": "1960s",
-      "weight": 0.0021
+      "weight": 0.0074
     }
   ],
   "country_distribution": [
@@ -189,11 +189,6 @@
       "label": "Columbia",
       "artists": 56,
       "scrobbles": 8649
-    },
-    {
-      "label": "[no label]",
-      "artists": 52,
-      "scrobbles": 2087
     },
     {
       "label": "Atlantic",
@@ -259,6 +254,11 @@
       "label": "4AD",
       "artists": 14,
       "scrobbles": 3382
+    },
+    {
+      "label": "Universal Music Latino",
+      "artists": 13,
+      "scrobbles": 2790
     }
   ],
   "musical_twin": "verygooood",
@@ -507,5 +507,5 @@
       "scrobbles_since": 2
     }
   ],
-  "generated_at": "2026-03-19T14:52:17.414434Z"
+  "generated_at": "2026-03-19T18:18:16.505981Z"
 }

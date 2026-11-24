@@ -9,147 +9,147 @@
   "genre_distribution": [
     {
       "genre": "rock",
-      "weight": 0.0531,
-      "score": 28059
+      "weight": 0.0468,
+      "score": 28248
     },
     {
       "genre": "alternative rock",
-      "weight": 0.0298,
-      "score": 15774
+      "weight": 0.0261,
+      "score": 15787
     },
     {
       "genre": "progressive rock",
-      "weight": 0.0253,
+      "weight": 0.0222,
       "score": 13404
     },
     {
       "genre": "electronic",
-      "weight": 0.0242,
-      "score": 12777
+      "weight": 0.0222,
+      "score": 13397
     },
     {
       "genre": "ambient",
-      "weight": 0.023,
-      "score": 12151
+      "weight": 0.0211,
+      "score": 12764
+    },
+    {
+      "genre": "alternative",
+      "weight": 0.0192,
+      "score": 11607
+    },
+    {
+      "genre": "indie",
+      "weight": 0.0191,
+      "score": 11556
     },
     {
       "genre": "experimental",
-      "weight": 0.0201,
+      "weight": 0.0176,
       "score": 10640
     },
     {
       "genre": "pop",
-      "weight": 0.0197,
-      "score": 10422
-    },
-    {
-      "genre": "indie",
-      "weight": 0.0193,
-      "score": 10194
-    },
-    {
-      "genre": "alternative",
-      "weight": 0.0189,
-      "score": 9971
+      "weight": 0.0173,
+      "score": 10459
     },
     {
       "genre": "art rock",
-      "weight": 0.0188,
+      "weight": 0.0165,
       "score": 9949
     },
     {
       "genre": "metal",
-      "weight": 0.0183,
-      "score": 9696
+      "weight": 0.0161,
+      "score": 9725
     },
     {
       "genre": "indie rock",
-      "weight": 0.0174,
+      "weight": 0.0153,
       "score": 9220
     },
     {
       "genre": "pop rock",
-      "weight": 0.0167,
+      "weight": 0.0146,
       "score": 8847
     },
     {
+      "genre": "post-rock",
+      "weight": 0.0141,
+      "score": 8537
+    },
+    {
       "genre": "singer-songwriter",
-      "weight": 0.0157,
+      "weight": 0.0138,
       "score": 8322
     },
     {
       "genre": "classic rock",
-      "weight": 0.0148,
-      "score": 7853
+      "weight": 0.0136,
+      "score": 8188
     },
     {
       "genre": "folk",
-      "weight": 0.0133,
-      "score": 7041
-    },
-    {
-      "genre": "post-rock",
-      "weight": 0.0133,
-      "score": 7038
+      "weight": 0.012,
+      "score": 7223
     },
     {
       "genre": "progressive metal",
-      "weight": 0.013,
+      "weight": 0.0114,
       "score": 6887
     },
     {
       "genre": "progressive",
-      "weight": 0.0121,
-      "score": 6414
+      "weight": 0.0109,
+      "score": 6567
     },
     {
       "genre": "experimental rock",
-      "weight": 0.0116,
-      "score": 6140
+      "weight": 0.0102,
+      "score": 6145
     }
   ],
   "decade_distribution": [
     {
       "decade": "Pre-60s",
-      "weight": 0.6239
+      "weight": 0.3631
     },
     {
       "decade": "2010s",
-      "weight": 0.1407
+      "weight": 0.1998
     },
     {
       "decade": "2000s",
-      "weight": 0.1266
+      "weight": 0.1933
     },
     {
       "decade": "1990s",
-      "weight": 0.0531
-    },
-    {
-      "decade": "2020s",
-      "weight": 0.0251
-    },
-    {
-      "decade": "1980s",
-      "weight": 0.0189
+      "weight": 0.1098
     },
     {
       "decade": "1970s",
-      "weight": 0.0104
+      "weight": 0.0407
+    },
+    {
+      "decade": "2020s",
+      "weight": 0.0404
+    },
+    {
+      "decade": "1980s",
+      "weight": 0.0366
     },
     {
       "decade": "1960s",
-      "weight": 0.0014
+      "weight": 0.0164
     }
   ],
   "country_distribution": [
     {
       "country": "US",
-      "weight": 0.4317
+      "weight": 0.4312
     },
     {
       "country": "GB",
-      "weight": 0.3332
+      "weight": 0.3339
     },
     {
       "country": "ES",
@@ -157,19 +157,19 @@
     },
     {
       "country": "CA",
-      "weight": 0.0411
+      "weight": 0.041
     },
     {
       "country": "FR",
-      "weight": 0.0353
+      "weight": 0.0354
     },
     {
       "country": "SE",
-      "weight": 0.0344
+      "weight": 0.0343
     },
     {
       "country": "DE",
-      "weight": 0.0255
+      "weight": 0.0254
     },
     {
       "country": "JP",
@@ -181,19 +181,14 @@
     },
     {
       "country": "IT",
-      "weight": 0.0151
+      "weight": 0.015
     }
   ],
   "top_labels": [
     {
-      "label": "[no label]",
-      "artists": 166,
-      "scrobbles": 1124
-    },
-    {
       "label": "Columbia",
       "artists": 102,
-      "scrobbles": 1041
+      "scrobbles": 1047
     },
     {
       "label": "Atlantic",
@@ -231,14 +226,14 @@
       "scrobbles": 402
     },
     {
+      "label": "Capitol Records",
+      "artists": 45,
+      "scrobbles": 456
+    },
+    {
       "label": "Rhino",
       "artists": 45,
       "scrobbles": 437
-    },
-    {
-      "label": "Capitol Records",
-      "artists": 44,
-      "scrobbles": 454
     },
     {
       "label": "Interscope Records",
@@ -251,14 +246,19 @@
       "scrobbles": 663
     },
     {
+      "label": "Domino",
+      "artists": 35,
+      "scrobbles": 286
+    },
+    {
       "label": "Nuclear Blast",
       "artists": 35,
       "scrobbles": 277
     },
     {
-      "label": "Domino",
-      "artists": 35,
-      "scrobbles": 269
+      "label": "Mercury Records",
+      "artists": 34,
+      "scrobbles": 349
     }
   ],
   "musical_twin": "Frikomid",
@@ -507,5 +507,5 @@
       "scrobbles_since": 2
     }
   ],
-  "generated_at": "2026-03-19T14:52:19.074604Z"
+  "generated_at": "2026-03-19T18:18:18.577068Z"
 }

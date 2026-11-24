@@ -2,170 +2,16 @@
   "user": {
     "id": 2,
     "username": "Frikomid",
-    "generated_at": "2026-03-19T14:52:16.214849Z"
+    "generated_at": "2026-03-19T18:18:14.968084Z"
   },
   "recommendations": [
     {
       "rank": 1,
       "artist": {
-        "id": 23154,
-        "name": "Miles Davis",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "rock",
-          "jazz",
-          "jazz fusion",
-          "classical",
-          "blues"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 1.0,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 1.0,
-          "explanation": "Lo escuchan 10 amigo(s). Nubis84 tiene 140 scrobbles y es tu perfil más similar (18% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 0.6945,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 140 scrobbles de este artista."
-        },
-        "group_consensus": {
-          "score": 0.7965,
-          "explanation": "10 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…"
-        },
-        "genre_bridge": {
-          "score": 1.0,
-          "explanation": "Tú y Nubis84 compartís gustos similares. Él también escucha mucho trumpet, post-bop y este artista es uno de sus favoritos."
-        },
-        "country_affinity": {
-          "score": 0.8396,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        }
-      },
-      "explanation_short": "Lo escuchan 10 amigo(s). Nubis84 tiene 140 scrobbles y es tu perfil más similar (18% compatibilidad). Tú y Nubis84 compartís gustos similares. Él también escucha mucho trumpet, post-bop y este artista es uno de sus favoritos.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 35139,
-        "name": "In A Silent Way",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "Nubis84",
-          "scrobbles": 140
-        },
-        {
-          "username": "sdecandelario",
-          "scrobbles": 62
-        },
-        {
-          "username": "verygooood",
-          "scrobbles": 147
-        },
-        {
-          "username": "GabredMared",
-          "scrobbles": 53
-        },
-        {
-          "username": "paqueradejere",
-          "scrobbles": 99
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "artist": {
-        "id": 15877,
-        "name": "Iron Maiden",
-        "country": "GB",
-        "formed_year": null,
-        "genres": [
-          "rock",
-          "metal",
-          "hard rock",
-          "heavy metal",
-          "nwobhm"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.8714,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.8893,
-          "explanation": "Lo escuchan 8 amigo(s). sdecandelario tiene 1641 scrobbles y es tu perfil más similar (17% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 0.7259,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 170 scrobbles de este artista."
-        },
-        "group_consensus": {
-          "score": 1.0,
-          "explanation": "8 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, alberto_gu…"
-        },
-        "genre_bridge": {
-          "score": 0.3571,
-          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho nwobhm, heavy metal y este artista es uno de sus favoritos."
-        },
-        "country_affinity": {
-          "score": 0.6894,
-          "explanation": "El 25% de tus escuchas son de artistas de GB. Este también es de allí."
-        }
-      },
-      "explanation_short": "8 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, alberto_gu… Lo escuchan 8 amigo(s). sdecandelario tiene 1641 scrobbles y es tu perfil más similar (17% compatibilidad).",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 24374,
-        "name": "Iron Maiden",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "sdecandelario",
-          "scrobbles": 1641
-        },
-        {
-          "username": "Nubis84",
-          "scrobbles": 170
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 3031
-        },
-        {
-          "username": "Rocky_stereo",
-          "scrobbles": 185
-        },
-        {
-          "username": "paqueradejere",
-          "scrobbles": 39
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "artist": {
         "id": 25695,
         "name": "Opeth",
         "country": "SE",
-        "formed_year": null,
+        "formed_year": 1990,
         "genres": [
           "art rock",
           "metal",
@@ -173,40 +19,48 @@
           "death metal",
           "progressive metal"
         ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
+        "cover_url": "https://i.scdn.co/image/ab6761610000e5eb45e1bb6e5285297f9e55e550",
+        "spotify_url": "https://open.spotify.com/artist/0ybFZ2Ab08V8hueghSXm6E",
+        "youtube_url": "https://www.youtube.com/channel/UCmQSJTFZaXN85gYk6W3XbdQ",
         "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
+        "bandcamp_url": "https://peth.bandcamp.com",
+        "rym_url": "https://rateyourmusic.com/artist/opeth"
       },
-      "final_score": 0.7959,
+      "final_score": 1.0,
       "confidence": "high",
       "category": "high_confidence",
       "engines": {
         "collab_direct": {
-          "score": 0.7458,
+          "score": 0.9563,
           "explanation": "Lo escuchan 6 amigo(s). Nubis84 tiene 582 scrobbles y es tu perfil más similar (18% compatibilidad)."
         },
         "musical_twin": {
-          "score": 0.9261,
+          "score": 1.0,
           "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 582 scrobbles de este artista."
         },
         "group_consensus": {
-          "score": 0.7498,
+          "score": 1.0,
           "explanation": "6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, paqueradejere, sdecandelario…"
         },
         "genre_bridge": {
-          "score": 0.4542,
-          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho progressive death metal, metal y este artista es uno de sus favoritos."
+          "score": 0.6988,
+          "explanation": "Tú y Lonsonxd compartís gustos similares. Él también escucha mucho metal, progressive-metal y este artista es uno de sus favoritos."
+        },
+        "decade_explorer": {
+          "score": 1.0,
+          "explanation": "El 25% de tus escuchas son de artistas de los 1990s. Este es de esa época."
+        },
+        "taste_inheritance": {
+          "score": 0.5997,
+          "explanation": "Después de su fase con Interpol, sdecandelario descubrió este artista — y tú también escuchas Interpol."
         }
       },
       "explanation_short": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 582 scrobbles de este artista. 6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, paqueradejere, sdecandelario…",
       "explanation_full": null,
       "recommended_album": {
-        "id": 39015,
-        "name": "In Cauda Venenum",
-        "year": null,
+        "id": 39019,
+        "name": "My Arms, Your Hearse",
+        "year": 1998,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": [
@@ -233,777 +87,65 @@
       ]
     },
     {
-      "rank": 4,
-      "artist": {
-        "id": 8158,
-        "name": "Dance",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "electronic",
-          "experimental electronic",
-          "synthwave",
-          "darksynth"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7789,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.7723,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 12366,
-        "name": "Loved To Death",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 5,
-      "artist": {
-        "id": 2755,
-        "name": "Asobi Seksu",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "dream pop",
-          "shoegaze"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.768,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.7406,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 3984,
-        "name": "Asobi Seksu",
-        "year": 2002,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 6,
-      "artist": {
-        "id": 29367,
-        "name": "Rush",
-        "country": "CA",
-        "formed_year": null,
-        "genres": [
-          "rock",
-          "pop rock",
-          "progressive rock",
-          "classic rock",
-          "hard rock"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7662,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.824,
-          "explanation": "Lo escuchan 8 amigo(s). Nubis84 tiene 322 scrobbles y es tu perfil más similar (18% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 0.8297,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 322 scrobbles de este artista."
-        },
-        "group_consensus": {
-          "score": 0.8731,
-          "explanation": "8 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, alberto_gu…"
-        },
-        "genre_bridge": {
-          "score": 0.1785,
-          "explanation": "Tú y Lonsonxd compartís gustos similares. Él también escucha mucho progressive, progressive rock y este artista es uno de sus favoritos."
-        }
-      },
-      "explanation_short": "8 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, alberto_gu… Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 322 scrobbles de este artista.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 44794,
-        "name": "Moving Pictures",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "Nubis84",
-          "scrobbles": 322
-        },
-        {
-          "username": "sdecandelario",
-          "scrobbles": 213
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 973
-        },
-        {
-          "username": "verygooood",
-          "scrobbles": 44
-        },
-        {
-          "username": "paqueradejere",
-          "scrobbles": 29
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "artist": {
-        "id": 762,
-        "name": "Abney Park",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "dark wave",
-          "gothic rock",
-          "steampunk"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7655,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.7334,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 760,
-        "name": "Lost Horizons",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 8,
-      "artist": {
-        "id": 14071,
-        "name": "Guns N' Roses",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "rock",
-          "art rock",
-          "punk rock",
-          "hard rock",
-          "aor"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7586,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.8017,
-          "explanation": "Lo escuchan 9 amigo(s). sdecandelario tiene 340 scrobbles y es tu perfil más similar (17% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 0.6157,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 86 scrobbles de este artista."
-        },
-        "group_consensus": {
-          "score": 0.7541,
-          "explanation": "9 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…"
-        },
-        "genre_bridge": {
-          "score": 0.2738,
-          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho glam metal, aor y este artista es uno de sus favoritos."
-        },
-        "country_affinity": {
-          "score": 0.8582,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        }
-      },
-      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí. Lo escuchan 9 amigo(s). sdecandelario tiene 340 scrobbles y es tu perfil más similar (17% compatibilidad).",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 21611,
-        "name": "The Spaghetti Incident?",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "sdecandelario",
-          "scrobbles": 340
-        },
-        {
-          "username": "Nubis84",
-          "scrobbles": 86
-        },
-        {
-          "username": "alberto_gu",
-          "scrobbles": 105
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 158
-        },
-        {
-          "username": "GabredMared",
-          "scrobbles": 21
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "artist": {
-        "id": 7037,
-        "name": "Coin Locker Kid",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "neo-psychedelia",
-          "experimental hip hop",
-          "abstract hip hop",
-          "sampledelia",
-          "sound collage"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7482,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.6829,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 10881,
-        "name": "SM",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 10,
-      "artist": {
-        "id": 10396,
-        "name": "Edward Skeletrix",
-        "country": "US",
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.736,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.6474,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 15778,
-        "name": "Museum Music",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 11,
-      "artist": {
-        "id": 7614,
-        "name": "Cuco",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "indie pop",
-          "bedroom pop"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7352,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.6448,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 11722,
-        "name": "Para Mi",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 12,
-      "artist": {
-        "id": 1061,
-        "name": "Agalloch",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "metal",
-          "doom metal",
-          "black metal",
-          "post-rock",
-          "progressive metal"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7265,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.5604,
-          "explanation": "Lo escuchan 6 amigo(s). sdecandelario tiene 375 scrobbles y es tu perfil más similar (17% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 0.7414,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 187 scrobbles de este artista."
-        },
-        "group_consensus": {
-          "score": 0.4916,
-          "explanation": "6 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, paqueradejere…"
-        },
-        "genre_bridge": {
-          "score": 0.1438,
-          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho folk metal, metal y este artista es uno de sus favoritos."
-        },
-        "country_affinity": {
-          "score": 0.8288,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 1169,
-        "name": "Pale Folklore",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "sdecandelario",
-          "scrobbles": 375
-        },
-        {
-          "username": "Nubis84",
-          "scrobbles": 187
-        },
-        {
-          "username": "GabredMared",
-          "scrobbles": 16
-        },
-        {
-          "username": "verygooood",
-          "scrobbles": 20
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 10
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "artist": {
-        "id": 6950,
-        "name": "Clown Core",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "jazz",
-          "electronic",
-          "experimental",
-          "avant-garde",
-          "noise"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7226,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.6081,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 10705,
-        "name": "Toilet",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 14,
-      "artist": {
-        "id": 8420,
-        "name": "Dave Bixby",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "folk"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7214,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.6046,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 12762,
-        "name": "Ode To Quetzalcoatl",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 15,
-      "artist": {
-        "id": 3805,
-        "name": "Ben Prunty",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "chiptune"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.721,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "country_affinity": {
-          "score": 0.6034,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 5736,
-        "name": "Into the Breach Soundtrack",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 16,
-      "artist": {
-        "id": 2927,
-        "name": "Audioslave",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "alternative rock",
-          "rock",
-          "hard rock",
-          "post-grunge"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.7122,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.7537,
-          "explanation": "Lo escuchan 8 amigo(s). sdecandelario tiene 152 scrobbles y es tu perfil más similar (17% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 0.4717,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 35 scrobbles de este artista."
-        },
-        "group_consensus": {
-          "score": 0.6652,
-          "explanation": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…"
-        },
-        "country_affinity": {
-          "score": 0.8478,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        }
-      },
-      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí. Lo escuchan 8 amigo(s). sdecandelario tiene 152 scrobbles y es tu perfil más similar (17% compatibilidad).",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 4217,
-        "name": "Out of Exile",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "sdecandelario",
-          "scrobbles": 152
-        },
-        {
-          "username": "Nubis84",
-          "scrobbles": 35
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 390
-        },
-        {
-          "username": "verygooood",
-          "scrobbles": 52
-        },
-        {
-          "username": "GabredMared",
-          "scrobbles": 32
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "artist": {
-        "id": 3104,
-        "name": "B L A C K I E",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "electronic",
-          "experimental",
-          "noise",
-          "hip hop",
-          "hardcore punk"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6965,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "anti_bubble": {
-          "score": 0.3754,
-          "explanation": "Solo EliasJ72 escucha este artista en todo el grupo. Encaja con tu gusto: electronic, experimental, singer-songwriter."
-        },
-        "country_affinity": {
-          "score": 0.6634,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 4595,
-        "name": "Noise God",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 18,
+      "rank": 2,
       "artist": {
         "id": 5239,
         "name": "Buena Vista Social Club",
         "country": "CU",
-        "formed_year": null,
+        "formed_year": 1996,
         "genres": [
           "jazz",
           "latin",
           "folk",
-          "son cubano",
-          "afro-cuban jazz"
+          "world",
+          "cuban"
         ],
-        "cover_url": null,
-        "spotify_url": null,
+        "cover_url": "https://i.scdn.co/image/ab6761610000e5ebe35db4d5803c5a4c77dd44db",
+        "spotify_url": "https://open.spotify.com/artist/11kBu957KTYoAltZHDm8gW",
         "youtube_url": null,
         "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
+        "bandcamp_url": "https://buena-vista-social-club.bandcamp.com",
+        "rym_url": "https://rateyourmusic.com/artist/buena-vista-social-club"
       },
-      "final_score": 0.6939,
+      "final_score": 0.9122,
       "confidence": "high",
       "category": "high_confidence",
       "engines": {
         "collab_direct": {
-          "score": 0.7799,
+          "score": 1.0,
           "explanation": "Lo escuchan 8 amigo(s). sdecandelario tiene 78 scrobbles y es tu perfil más similar (17% compatibilidad)."
         },
         "group_consensus": {
-          "score": 0.6903,
+          "score": 0.9199,
           "explanation": "8 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, Rocky_stereo…"
         },
         "genre_bridge": {
-          "score": 0.6126,
-          "explanation": "Tú y GabredMared compartís gustos similares. Él también escucha mucho pilón, son cubano y este artista es uno de sus favoritos."
+          "score": 0.8471,
+          "explanation": "Tú y GabredMared compartís gustos similares. Él también escucha mucho latin-jazz, son cubano y este artista es uno de sus favoritos."
+        },
+        "decade_explorer": {
+          "score": 0.785,
+          "explanation": "El 25% de tus escuchas son de artistas de los 1990s. Este es de esa época."
         },
         "trending_group": {
-          "score": 0.2744,
+          "score": 0.3367,
           "explanation": "GabredMared está obsesionado últimamente: 23 scrobbles en las últimas 4 semanas (×23.0 su media habitual)."
+        },
+        "discovery_chain": {
+          "score": 0.8325,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con The Horrors, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.3138,
+          "explanation": "Después de su fase con The Antlers, sdecandelario descubrió este artista — y tú también escuchas The Antlers."
         }
       },
       "explanation_short": "Lo escuchan 8 amigo(s). sdecandelario tiene 78 scrobbles y es tu perfil más similar (17% compatibilidad). 8 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, Rocky_stereo…",
       "explanation_full": null,
       "recommended_album": {
-        "id": 8060,
-        "name": "Lost and Found",
-        "year": null,
+        "id": 8057,
+        "name": "At Carnegie Hall",
+        "year": 2008,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": [
@@ -1030,328 +172,7 @@
       ]
     },
     {
-      "rank": 19,
-      "artist": {
-        "id": 28035,
-        "name": "Rage Against the Machine",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "alternative rock",
-          "rock",
-          "alternative metal",
-          "metal",
-          "nu metal"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6927,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.6048,
-          "explanation": "Lo escuchan 7 amigo(s). Nubis84 tiene 122 scrobbles y es tu perfil más similar (18% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 0.6722,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 122 scrobbles de este artista."
-        },
-        "group_consensus": {
-          "score": 0.5933,
-          "explanation": "7 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, Rocky_stereo…"
-        },
-        "genre_bridge": {
-          "score": 0.3776,
-          "explanation": "Tú y Lonsonxd compartís gustos similares. Él también escucha mucho rap rock, metal y este artista es uno de sus favoritos."
-        },
-        "country_affinity": {
-          "score": 0.8514,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        }
-      },
-      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí. Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 122 scrobbles de este artista.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 42953,
-        "name": "Live at the Grand Olympic Auditorium",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "Nubis84",
-          "scrobbles": 122
-        },
-        {
-          "username": "sdecandelario",
-          "scrobbles": 137
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 397
-        },
-        {
-          "username": "alberto_gu",
-          "scrobbles": 29
-        },
-        {
-          "username": "EliasJ72",
-          "scrobbles": 36
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "artist": {
-        "id": 31230,
-        "name": "Slipknot",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "alternative rock",
-          "rock",
-          "alternative metal",
-          "metal",
-          "nu metal"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6882,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.6448,
-          "explanation": "Lo escuchan 9 amigo(s). sdecandelario tiene 79 scrobbles y es tu perfil más similar (17% compatibilidad)."
-        },
-        "group_consensus": {
-          "score": 0.8583,
-          "explanation": "9 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, Rocky_stereo…"
-        },
-        "genre_bridge": {
-          "score": 0.2232,
-          "explanation": "Tú y Lonsonxd compartís gustos similares. Él también escucha mucho nu-metal, metal y este artista es uno de sus favoritos."
-        },
-        "country_affinity": {
-          "score": 0.9298,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        }
-      },
-      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí. 9 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, Rocky_stereo…",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 47571,
-        "name": "Iowa",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "sdecandelario",
-          "scrobbles": 79
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 572
-        },
-        {
-          "username": "Nubis84",
-          "scrobbles": 14
-        },
-        {
-          "username": "EliasJ72",
-          "scrobbles": 88
-        },
-        {
-          "username": "paqueradejere",
-          "scrobbles": 7
-        }
-      ]
-    },
-    {
-      "rank": 21,
-      "artist": {
-        "id": 28813,
-        "name": "Riverside",
-        "country": "PL",
-        "formed_year": null,
-        "genres": [
-          "rock",
-          "progressive rock",
-          "progressive metal",
-          "progressive",
-          "polish"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6786,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.4871,
-          "explanation": "Lo escuchan 5 amigo(s). Nubis84 tiene 916 scrobbles y es tu perfil más similar (18% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 1.0,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 916 scrobbles de este artista."
-        },
-        "group_consensus": {
-          "score": 0.6005,
-          "explanation": "5 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, alberto_gu, sdecandelario…"
-        }
-      },
-      "explanation_short": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 916 scrobbles de este artista. 5 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, alberto_gu, sdecandelario…",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 44063,
-        "name": "Love, Fear and the Time Machine",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": [
-        {
-          "username": "Nubis84",
-          "scrobbles": 916
-        },
-        {
-          "username": "sdecandelario",
-          "scrobbles": 119
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 213
-        },
-        {
-          "username": "BipolarMuzik",
-          "scrobbles": 2372
-        },
-        {
-          "username": "alberto_gu",
-          "scrobbles": 1
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "artist": {
-        "id": 40648,
-        "name": "The Cure",
-        "country": null,
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6772,
-      "confidence": "high",
-      "category": "high_confidence",
-      "engines": {
-        "collab_direct": {
-          "score": 0.6417,
-          "explanation": "Lo escuchan 9 amigo(s). verygooood tiene 144 scrobbles y es tu perfil más similar (12% compatibilidad)."
-        },
-        "group_consensus": {
-          "score": 0.5667,
-          "explanation": "9 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, Rocky_stereo…"
-        },
-        "trending_group": {
-          "score": 1.0,
-          "explanation": "alberto_gu está obsesionado últimamente: 21 scrobbles en las últimas 4 semanas (×21.0 su media habitual)."
-        }
-      },
-      "explanation_short": "alberto_gu está obsesionado últimamente: 21 scrobbles en las últimas 4 semanas (×21.0 su media habitual). Lo escuchan 9 amigo(s). verygooood tiene 144 scrobbles y es tu perfil más similar (12% compatibilidad).",
-      "explanation_full": null,
-      "recommended_album": null,
-      "friends_who_listen": [
-        {
-          "username": "verygooood",
-          "scrobbles": 144
-        },
-        {
-          "username": "sdecandelario",
-          "scrobbles": 14
-        },
-        {
-          "username": "Lonsonxd",
-          "scrobbles": 45
-        },
-        {
-          "username": "alberto_gu",
-          "scrobbles": 23
-        },
-        {
-          "username": "paqueradejere",
-          "scrobbles": 20
-        }
-      ]
-    },
-    {
-      "rank": 23,
-      "artist": {
-        "id": 36253,
-        "name": "Transatlantic",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "rock",
-          "progressive rock",
-          "progressive metal",
-          "progressive",
-          "supergroup"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6693,
-      "confidence": "high",
-      "category": "adventurous",
-      "engines": {
-        "musical_twin": {
-          "score": 0.7656,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 217 scrobbles de este artista."
-        },
-        "country_affinity": {
-          "score": 0.82,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
-        }
-      },
-      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí. Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 217 scrobbles de este artista.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 55841,
-        "name": "Kaleidoscope",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 24,
+      "rank": 3,
       "artist": {
         "id": 31392,
         "name": "Soda Stereo",
@@ -1371,33 +192,41 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6584,
+      "final_score": 0.829,
       "confidence": "high",
       "category": "high_confidence",
       "engines": {
         "collab_direct": {
-          "score": 0.6714,
+          "score": 0.8609,
           "explanation": "Lo escuchan 8 amigo(s). verygooood tiene 634 scrobbles y es tu perfil más similar (12% compatibilidad)."
         },
         "group_consensus": {
-          "score": 0.7419,
+          "score": 0.9893,
           "explanation": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…"
         },
         "genre_bridge": {
-          "score": 0.3818,
+          "score": 0.3915,
           "explanation": "Tú y GabredMared compartís gustos similares. Él también escucha mucho rock argentino, rock en espanol y este artista es uno de sus favoritos."
         },
         "trending_group": {
-          "score": 0.5863,
+          "score": 0.7194,
           "explanation": "GabredMared está obsesionado últimamente: 32 scrobbles en las últimas 4 semanas (×32.0 su media habitual)."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "taste_inheritance": {
+          "score": 0.1984,
+          "explanation": "Después de su fase con The Flaming Lips, GabredMared descubrió este artista — y tú también escuchas The Flaming Lips."
         }
       },
-      "explanation_short": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84… Lo escuchan 8 amigo(s). verygooood tiene 634 scrobbles y es tu perfil más similar (12% compatibilidad).",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. 8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…",
       "explanation_full": null,
       "recommended_album": {
-        "id": 47822,
-        "name": "Me Verás Volver (Hits & Más)",
-        "year": null,
+        "id": 47814,
+        "name": "Canción Animal",
+        "year": 2007,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": [
@@ -1424,18 +253,18 @@
       ]
     },
     {
-      "rank": 25,
+      "rank": 4,
       "artist": {
-        "id": 1191,
-        "name": "Akira Yamaoka",
-        "country": "JP",
+        "id": 5647,
+        "name": "Camilo Sesto",
+        "country": "ES",
         "formed_year": null,
         "genres": [
-          "rock",
-          "experimental",
-          "lo-fi",
-          "ambient",
-          "dark ambient"
+          "latin",
+          "pop",
+          "singer-songwriter",
+          "latin ballad",
+          "canción melódica"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -1444,67 +273,2436 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6574,
+      "final_score": 0.7227,
       "confidence": "high",
       "category": "high_confidence",
       "engines": {
         "collab_direct": {
-          "score": 0.3488,
-          "explanation": "Lo escuchan 6 amigo(s). Nubis84 tiene 172 scrobbles y es tu perfil más similar (18% compatibilidad)."
-        },
-        "musical_twin": {
-          "score": 0.7278,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 172 scrobbles de este artista."
+          "score": 0.7855,
+          "explanation": "Lo escuchan 8 amigo(s). GabredMared tiene 386 scrobbles y es tu perfil más similar (13% compatibilidad)."
         },
         "group_consensus": {
-          "score": 0.5627,
-          "explanation": "6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, alberto_gu…"
+          "score": 0.9869,
+          "explanation": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…"
+        },
+        "discovery_chain": {
+          "score": 0.5713,
+          "explanation": "alberto_gu descubrió este artista poco después de empezar con Moby, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.147,
+          "explanation": "Después de su fase con Arca, GabredMared descubrió este artista — y tú también escuchas Arca."
+        }
+      },
+      "explanation_short": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84… Lo escuchan 8 amigo(s). GabredMared tiene 386 scrobbles y es tu perfil más similar (13% compatibilidad).",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 8707,
+        "name": "Jesucristo Superstar",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "GabredMared",
+          "scrobbles": 386
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 583
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 28
+        },
+        {
+          "username": "Rocky_stereo",
+          "scrobbles": 47
+        },
+        {
+          "username": "EliasJ72",
+          "scrobbles": 51
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "artist": {
+        "id": 21805,
+        "name": "Manu Chao",
+        "country": "FR",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "country",
+          "latin",
+          "pop",
+          "electronic"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.7091,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "collab_direct": {
+          "score": 0.7424,
+          "explanation": "Lo escuchan 7 amigo(s). GabredMared tiene 496 scrobbles y es tu perfil más similar (13% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.7816,
+          "explanation": "7 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, Rocky_stereo…"
+        },
+        "taste_inheritance": {
+          "score": 1.0,
+          "explanation": "Después de su fase con Interpol, sdecandelario descubrió este artista — y tú también escuchas Interpol."
+        }
+      },
+      "explanation_short": "Después de su fase con Interpol, sdecandelario descubrió este artista — y tú también escuchas Interpol. 7 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, Rocky_stereo…",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 33160,
+        "name": "Proxima Estacion: Esperanza",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "GabredMared",
+          "scrobbles": 496
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 106
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 50
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 31
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 4
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "artist": {
+        "id": 23156,
+        "name": "Miles Kane",
+        "country": "GB",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "pop rock",
+          "indie rock",
+          "british",
+          "indie"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6991,
+      "confidence": "high",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.7443,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Wild Beasts, que tú también escuchas."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Nubis84 descubrió este artista poco después de empezar con Wild Beasts, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 35162,
+        "name": "Colour Of The Trap",
+        "year": 2011,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 7,
+      "artist": {
+        "id": 33281,
+        "name": "Tenacious D",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "alternative rock",
+          "rock",
+          "hard rock",
+          "comedy",
+          "comedy rock"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6965,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "country_affinity": {
+          "score": 0.6201,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
         },
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.6006,
+          "explanation": "sdecandelario descubrió este artista poco después de empezar con Chromatics, que tú también escuchas."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 172 scrobbles de este artista.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
       "explanation_full": null,
       "recommended_album": {
-        "id": 1395,
-        "name": "SILENT HILL3 (Original Soundtrack)",
+        "id": 50934,
+        "name": "Rize of the Fenix",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 8,
+      "artist": {
+        "id": 34739,
+        "name": "The Offspring",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "alternative rock",
+          "rock",
+          "punk",
+          "punk rock",
+          "comedy rock"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6946,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6413,
+          "explanation": "Lo escuchan 7 amigo(s). sdecandelario tiene 633 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.4712,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 28 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.7807,
+          "explanation": "7 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, alberto_gu…"
+        },
+        "genre_bridge": {
+          "score": 0.2591,
+          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho punk rock, punk y este artista es uno de sus favoritos."
+        },
+        "country_affinity": {
+          "score": 0.8457,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 53523,
+        "name": "Let the Bad Times Roll",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 633
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 28
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 6
+        },
+        {
+          "username": "EliasJ72",
+          "scrobbles": 23
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 4
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "artist": {
+        "id": 33538,
+        "name": "The Ataris",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "punk",
+          "punk rock",
+          "emo",
+          "pop punk"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6818,
+      "confidence": "high",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.6889,
+          "explanation": "sdecandelario descubrió este artista poco después de empezar con Spoon, que tú también escuchas."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. sdecandelario descubrió este artista poco después de empezar con Spoon, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 51330,
+        "name": "So Long, Astoria",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 10,
+      "artist": {
+        "id": 13130,
+        "name": "Gentle Giant",
+        "country": "GB",
+        "formed_year": 1970,
+        "genres": [
+          "rock",
+          "art rock",
+          "progressive rock",
+          "classic rock",
+          "progressive"
+        ],
+        "cover_url": "https://i.scdn.co/image/ab6761610000e5eba66894a8af6541d3019e1d7a",
+        "spotify_url": "https://open.spotify.com/artist/1hrQ50kU6hMQBVLatqUqnO",
+        "youtube_url": null,
+        "lastfm_url": "https://www.last.fm/music/Gentle+Giant",
+        "bandcamp_url": "https://gentlegiantrecords.bandcamp.com",
+        "rym_url": null
+      },
+      "final_score": 0.6791,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "collab_direct": {
+          "score": 0.666,
+          "explanation": "Lo escuchan 7 amigo(s). Lonsonxd tiene 745 scrobbles y es tu perfil más similar (10% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.4143,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 20 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.8348,
+          "explanation": "7 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, paqueradejere…"
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "taste_inheritance": {
+          "score": 0.2162,
+          "explanation": "Después de su fase con David Bowie, Lonsonxd descubrió este artista — y tú también escuchas David Bowie."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. 7 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, paqueradejere…",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 20104,
+        "name": "Octopus (Steven Wilson Mix)",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 745
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 20
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 14
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 63
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 12
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "artist": {
+        "id": 25943,
+        "name": "Over the Rhine",
+        "country": "US",
+        "formed_year": 1989,
+        "genres": [
+          "folk",
+          "folk rock",
+          "alternative",
+          "indie",
+          "female vocalists"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6707,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "musical_twin": {
+          "score": 0.8015,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 188 scrobbles de este artista."
+        },
+        "decade_explorer": {
+          "score": 0.691,
+          "explanation": "El 28% de tus escuchas son de artistas de los 1980s. Este es de esa época."
+        },
+        "country_affinity": {
+          "score": 0.6829,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "discovery_chain": {
+          "score": 0.3887,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Placebo, que tú también escuchas."
+        }
+      },
+      "explanation_short": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 188 scrobbles de este artista. El 28% de tus escuchas son de artistas de los 1980s. Este es de esa época.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 39351,
+        "name": "Films For Radio",
+        "year": 2001,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 12,
+      "artist": {
+        "id": 36253,
+        "name": "Transatlantic",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "progressive rock",
+          "progressive metal",
+          "progressive",
+          "supergroup"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6623,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "musical_twin": {
+          "score": 0.8267,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 217 scrobbles de este artista."
+        },
+        "country_affinity": {
+          "score": 0.82,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "discovery_chain": {
+          "score": 0.4762,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Neutral Milk Hotel, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.2773,
+          "explanation": "Después de su fase con Slowdive, Nubis84 descubrió este artista — y tú también escuchas Slowdive."
+        }
+      },
+      "explanation_short": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 217 scrobbles de este artista. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 55841,
+        "name": "Kaleidoscope",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 13,
+      "artist": {
+        "id": 4059,
+        "name": "Big L",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "hip hop",
+          "east coast hip hop"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6604,
+      "confidence": "high",
+      "category": "adventurous",
+      "engines": {
+        "country_affinity": {
+          "score": 0.6201,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 6070,
+        "name": "The Big Picture",
+        "year": 2000,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 14,
+      "artist": {
+        "id": 21448,
+        "name": "Madeon",
+        "country": "FR",
+        "formed_year": null,
+        "genres": [
+          "electronic",
+          "dance",
+          "house",
+          "electropop",
+          "electro house"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.659,
+      "confidence": "high",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.6157,
+          "explanation": "sdecandelario descubrió este artista poco después de empezar con iamamiwhoami, que tú también escuchas."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. sdecandelario descubrió este artista poco después de empezar con iamamiwhoami, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 32564,
+        "name": "Adventure",
+        "year": 2015,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 15,
+      "artist": {
+        "id": 41709,
+        "name": "Daft Punk",
+        "country": null,
+        "formed_year": null,
+        "genres": [],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6586,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6805,
+          "explanation": "Lo escuchan 8 amigo(s). verygooood tiene 415 scrobbles y es tu perfil más similar (12% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.4304,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 22 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.8279,
+          "explanation": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Nubis84, alberto_gu…"
+        },
+        "trending_group": {
+          "score": 0.2901,
+          "explanation": "GabredMared está obsesionado últimamente: 17 scrobbles en las últimas 4 semanas (×17.0 su media habitual)."
+        },
+        "sync_listen": {
+          "score": 1.0,
+          "explanation": "6 amigos (GabredMared, paqueradejere, Nubis84…) descubrieron este artista al mismo tiempo — tendencia compartida del grupo."
+        }
+      },
+      "explanation_short": "6 amigos (GabredMared, paqueradejere, Nubis84…) descubrieron este artista al mismo tiempo — tendencia compartida del grupo. 8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Nubis84, alberto_gu…",
+      "explanation_full": null,
+      "recommended_album": null,
+      "friends_who_listen": [
+        {
+          "username": "verygooood",
+          "scrobbles": 415
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 22
+        },
+        {
+          "username": "GabredMared",
+          "scrobbles": 76
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 3
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 6
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "artist": {
+        "id": 33737,
+        "name": "The Byrds",
+        "country": "US",
+        "formed_year": 1964,
+        "genres": [
+          "rock",
+          "pop rock",
+          "country",
+          "pop",
+          "psychedelic pop"
+        ],
+        "cover_url": "https://i.scdn.co/image/f1cf7faba3223b4be7a0734f7c5cccaa39630570",
+        "spotify_url": "https://open.spotify.com/artist/1PCZpxHJz7WAMF8EEq8bfc",
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": "https://thebyrds-sd.bandcamp.com",
+        "rym_url": "https://rateyourmusic.com/artist/the-byrds"
+      },
+      "final_score": 0.6582,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "collab_direct": {
+          "score": 0.4088,
+          "explanation": "Lo escuchan 6 amigo(s). paqueradejere tiene 169 scrobbles y es tu perfil más similar (11% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.4953,
+          "explanation": "6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, alberto_gu…"
+        },
+        "country_affinity": {
+          "score": 0.7082,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 1.0,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Placebo, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.197,
+          "explanation": "Después de su fase con Slowdive, Nubis84 descubrió este artista — y tú también escuchas Slowdive."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Nubis84 descubrió este artista poco después de empezar con Placebo, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 51664,
+        "name": "Mr. Tambourine Man (2005 MFSL Hybrid SACD)",
+        "year": 1965,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "paqueradejere",
+          "scrobbles": 169
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 61
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 9
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 3
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 1
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "artist": {
+        "id": 3461,
+        "name": "Barbra Streisand",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "easy listening",
+          "pop",
+          "soft rock",
+          "disco",
+          "ballad"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6538,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "anti_bubble": {
+          "score": 0.4185,
+          "explanation": "Solo GabredMared escucha este artista en todo el grupo. Encaja con tu gusto: pop."
+        },
+        "country_affinity": {
+          "score": 0.6976,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 5149,
+        "name": "The Essential Barbra Streisand",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 18,
+      "artist": {
+        "id": 25020,
+        "name": "No-Man",
+        "country": "GB",
+        "formed_year": 1986,
+        "genres": [
+          "art pop",
+          "art rock",
+          "electronic",
+          "experimental",
+          "progressive rock"
+        ],
+        "cover_url": "https://i.scdn.co/image/ab6761610000e5eb2a9fe9f5cd26cce51a8f3f94",
+        "spotify_url": "https://open.spotify.com/artist/1S5WLkcajugOGAx0DfVyIf",
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": "https://no-man.bandcamp.com",
+        "rym_url": "https://rateyourmusic.com/artist/no-man"
+      },
+      "final_score": 0.6523,
+      "confidence": "high",
+      "category": "adventurous",
+      "engines": {
+        "musical_twin": {
+          "score": 0.8788,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 292 scrobbles de este artista."
+        },
+        "decade_explorer": {
+          "score": 0.752,
+          "explanation": "El 28% de tus escuchas son de artistas de los 1980s. Este es de esa época."
+        }
+      },
+      "explanation_short": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 292 scrobbles de este artista. El 28% de tus escuchas son de artistas de los 1980s. Este es de esa época.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 38160,
+        "name": "Returning Jesus",
+        "year": 2002,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 19,
+      "artist": {
+        "id": 25927,
+        "name": "OutKast",
+        "country": "US",
+        "formed_year": 1991,
+        "genres": [
+          "pop",
+          "hip hop",
+          "dirty south",
+          "southern hip hop",
+          "soul"
+        ],
+        "cover_url": "https://i.scdn.co/image/ab6761610000e5eb0cb3f95b9f8f7337e135a925",
+        "spotify_url": "https://open.spotify.com/artist/1G9G7WwrXka3Z1r7aIDjI7",
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": "https://outkastrecords.bandcamp.com",
+        "rym_url": "https://rateyourmusic.com/artist/outkast"
+      },
+      "final_score": 0.6521,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6586,
+          "explanation": "Lo escuchan 7 amigo(s). Nubis84 tiene 36 scrobbles y es tu perfil más similar (18% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.5141,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 36 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.6969,
+          "explanation": "7 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Nubis84, Rocky_stereo…"
+        },
+        "genre_bridge": {
+          "score": 0.1543,
+          "explanation": "Tú y alberto_gu compartís gustos similares. Él también escucha mucho southern hip hop, conscious hip hop y este artista es uno de sus favoritos."
+        },
+        "decade_explorer": {
+          "score": 0.7127,
+          "explanation": "El 25% de tus escuchas son de artistas de los 1990s. Este es de esa época."
+        },
+        "country_affinity": {
+          "score": 0.7906,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "discovery_chain": {
+          "score": 0.6355,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Sufjan Stevens, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.1729,
+          "explanation": "Después de su fase con David Bowie, alberto_gu descubrió este artista — y tú también escuchas David Bowie."
+        }
+      },
+      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí. El 25% de tus escuchas son de artistas de los 1990s. Este es de esa época.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 39328,
+        "name": "ATLiens",
+        "year": 1996,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "Nubis84",
+          "scrobbles": 36
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 282
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 13
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 22
+        },
+        {
+          "username": "EliasJ72",
+          "scrobbles": 100
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "artist": {
+        "id": 40011,
+        "name": "toe",
+        "country": "JP",
+        "formed_year": null,
+        "genres": [
+          "post-rock",
+          "instrumental",
+          "post rock",
+          "math rock",
+          "japanese"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6504,
+      "confidence": "high",
+      "category": "high_confidence",
+      "engines": {
+        "collab_direct": {
+          "score": 0.7687,
+          "explanation": "Lo escuchan 8 amigo(s). Nubis84 tiene 20 scrobbles y es tu perfil más similar (18% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.4143,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 20 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.6184,
+          "explanation": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…"
+        },
+        "trending_group": {
+          "score": 1.0,
+          "explanation": "verygooood está obsesionado últimamente: 37 scrobbles en las últimas 4 semanas (×37.0 su media habitual)."
+        }
+      },
+      "explanation_short": "verygooood está obsesionado últimamente: 37 scrobbles en las últimas 4 semanas (×37.0 su media habitual). Lo escuchan 8 amigo(s). Nubis84 tiene 20 scrobbles y es tu perfil más similar (18% compatibilidad).",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 60933,
+        "name": "For Long Tomorrow",
+        "year": 2009,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "Nubis84",
+          "scrobbles": 20
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 19
+        },
+        {
+          "username": "GabredMared",
+          "scrobbles": 41
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 64
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 48
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "artist": {
+        "id": 13218,
+        "name": "Gerry Mulligan",
+        "country": "US",
+        "formed_year": 1927,
+        "genres": [
+          "big band",
+          "easy listening",
+          "jazz",
+          "saxophone",
+          "bebop"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6492,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "country_affinity": {
+          "score": 0.5842,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 20198,
+        "name": "Gerry Mulligan Meets Ben Webster",
+        "year": 2018,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 22,
+      "artist": {
+        "id": 14747,
+        "name": "Herbie Hancock",
+        "country": "US",
+        "formed_year": 1940,
+        "genres": [
+          "jazz",
+          "electro",
+          "jazz fusion",
+          "classical",
+          "funk"
+        ],
+        "cover_url": "https://i.scdn.co/image/ab6761610000e5ebca17170af02af227d6ea0c31",
+        "spotify_url": "https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW",
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": "https://herbielancock.bandcamp.com",
+        "rym_url": "https://rateyourmusic.com/artist/herbie-hancock"
+      },
+      "final_score": 0.6477,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.4537,
+          "explanation": "Lo escuchan 7 amigo(s). sdecandelario tiene 9 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.2973,
+          "explanation": "7 de 11 del grupo lo escuchan: GabredMared, Nubis84, Rocky_stereo, alberto_gu…"
+        },
+        "genre_bridge": {
+          "score": 1.0,
+          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho the miles davis quintet, the hank mobley quintet y este artista es uno de sus favoritos."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.5828,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Placebo, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.1597,
+          "explanation": "Después de su fase con Wild Beasts, sdecandelario descubrió este artista — y tú también escuchas Wild Beasts."
+        }
+      },
+      "explanation_short": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho the miles davis quintet, the hank mobley quintet y este artista es uno de sus favoritos. Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 22656,
+        "name": "Maiden Voyage",
+        "year": 1965,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 9
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 17
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 11
+        },
+        {
+          "username": "GabredMared",
+          "scrobbles": 6
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 7
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "artist": {
+        "id": 15841,
+        "name": "Invisible",
+        "country": "AR",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "art rock",
+          "progressive rock",
+          "classic rock",
+          "progressive"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6462,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6262,
+          "explanation": "Lo escuchan 6 amigo(s). GabredMared tiene 235 scrobbles y es tu perfil más similar (13% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.7484,
+          "explanation": "6 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, Rocky_stereo…"
+        },
+        "genre_bridge": {
+          "score": 0.332,
+          "explanation": "Tú y Lonsonxd compartís gustos similares. Él también escucha mucho spinetta, rock argentino y este artista es uno de sus favoritos."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "taste_inheritance": {
+          "score": 0.2013,
+          "explanation": "Después de su fase con iamamiwhoami, GabredMared descubrió este artista — y tú también escuchas iamamiwhoami."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. 6 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, Rocky_stereo…",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 24311,
+        "name": "El Jardin De Los Presentes",
+        "year": 2008,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "GabredMared",
+          "scrobbles": 235
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 591
+        },
+        {
+          "username": "Rocky_stereo",
+          "scrobbles": 214
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 21
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 15
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "artist": {
+        "id": 5553,
+        "name": "Caifanes",
+        "country": "MX",
+        "formed_year": null,
+        "genres": [
+          "alternative rock",
+          "rock",
+          "latin",
+          "post-punk",
+          "gothic rock"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.646,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.8583,
+          "explanation": "Lo escuchan 6 amigo(s). GabredMared tiene 1272 scrobbles y es tu perfil más similar (13% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.8694,
+          "explanation": "6 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Rocky_stereo, alberto_gu…"
+        },
+        "genre_bridge": {
+          "score": 0.2859,
+          "explanation": "Tú y GabredMared compartís gustos similares. Él también escucha mucho cumbia mexicana, latin rock y este artista es uno de sus favoritos."
+        },
+        "taste_inheritance": {
+          "score": 0.232,
+          "explanation": "Después de su fase con iamamiwhoami, GabredMared descubrió este artista — y tú también escuchas iamamiwhoami."
+        }
+      },
+      "explanation_short": "6 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Rocky_stereo, alberto_gu… Lo escuchan 6 amigo(s). GabredMared tiene 1272 scrobbles y es tu perfil más similar (13% compatibilidad).",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 8510,
+        "name": "Caifanes",
+        "year": 1988,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "GabredMared",
+          "scrobbles": 1272
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 471
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 32
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 149
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 101
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "artist": {
+        "id": 21064,
+        "name": "Lupita D'Alessio",
+        "country": "MX",
+        "formed_year": null,
+        "genres": [
+          "pop",
+          "all",
+          "latin pop",
+          "female vocalists",
+          "latin ballad"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6444,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "anti_bubble": {
+          "score": 0.612,
+          "explanation": "Solo GabredMared escucha este artista en todo el grupo. Encaja con tu gusto: pop, female vocalists."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Solo GabredMared escucha este artista en todo el grupo. Encaja con tu gusto: pop, female vocalists.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 32040,
+        "name": "Mentiras",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 26,
+      "artist": {
+        "id": 24382,
+        "name": "Nas",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "hip hop",
+          "east coast hip hop",
+          "hip-hop",
+          "boom bap",
+          "hardcore hip hop"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6442,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6119,
+          "explanation": "Lo escuchan 6 amigo(s). verygooood tiene 167 scrobbles y es tu perfil más similar (12% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.4451,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 24 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.5676,
+          "explanation": "6 de 11 del grupo lo escuchan: EliasJ72, Nubis84, Rocky_stereo, alberto_gu…"
+        },
+        "genre_bridge": {
+          "score": 0.3256,
+          "explanation": "Tú y alberto_gu compartís gustos similares. Él también escucha mucho new-york, east coast hip hop y este artista es uno de sus favoritos."
+        },
+        "country_affinity": {
+          "score": 0.7639,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 37149,
+        "name": "Illmatic",
+        "year": 1994,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "verygooood",
+          "scrobbles": 167
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 24
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 137
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 20
+        },
+        {
+          "username": "Rocky_stereo",
+          "scrobbles": 9
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "artist": {
+        "id": 7329,
+        "name": "Corrosion of Conformity",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "alternative metal",
+          "metal",
+          "punk",
+          "stoner metal",
+          "stoner rock"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6342,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.5361,
+          "explanation": "sdecandelario descubrió este artista poco después de empezar con Interpol, que tú también escuchas."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. sdecandelario descubrió este artista poco después de empezar con Interpol, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 11301,
+        "name": "No Cross No Crown",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 28,
+      "artist": {
+        "id": 6021,
+        "name": "Catherine Wheel",
+        "country": "GB",
+        "formed_year": null,
+        "genres": [
+          "alternative rock",
+          "shoegaze"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6196,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.4633,
+          "explanation": "Lo escuchan 6 amigo(s). Nubis84 tiene 117 scrobbles y es tu perfil más similar (18% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.7185,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 117 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.4794,
+          "explanation": "6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, paqueradejere…"
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "taste_inheritance": {
+          "score": 0.2162,
+          "explanation": "Después de su fase con Arca, Nubis84 descubrió este artista — y tú también escuchas Arca."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 117 scrobbles de este artista.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 9318,
+        "name": "Wishville",
         "year": null,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": [
         {
           "username": "Nubis84",
-          "scrobbles": 172
+          "scrobbles": 117
         },
         {
-          "username": "Lonsonxd",
-          "scrobbles": 44
+          "username": "verygooood",
+          "scrobbles": 86
         },
         {
-          "username": "BipolarMuzik",
-          "scrobbles": 850
+          "username": "paqueradejere",
+          "scrobbles": 8
         },
         {
           "username": "Rocky_stereo",
-          "scrobbles": 6
+          "scrobbles": 9
         },
         {
-          "username": "alberto_gu",
+          "username": "sdecandelario",
+          "scrobbles": 1
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "artist": {
+        "id": 17191,
+        "name": "Jon Bellion",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "pop",
+          "electronic",
+          "experimental",
+          "hip hop",
+          "hip-hop"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6182,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "anti_bubble": {
+          "score": 0.7669,
+          "explanation": "Solo GabredMared escucha este artista en todo el grupo. Encaja con tu gusto: pop, electronic, experimental."
+        },
+        "country_affinity": {
+          "score": 0.826,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        }
+      },
+      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí. Solo GabredMared escucha este artista en todo el grupo. Encaja con tu gusto: pop, electronic, experimental.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 26300,
+        "name": "The Definition",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 30,
+      "artist": {
+        "id": 31180,
+        "name": "Slayer",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "metal",
+          "nu metal",
+          "heavy metal",
+          "crossover thrash",
+          "thrash metal"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6172,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.5991,
+          "explanation": "Lo escuchan 5 amigo(s). sdecandelario tiene 697 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.4225,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 21 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.669,
+          "explanation": "5 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, sdecandelario…"
+        },
+        "genre_bridge": {
+          "score": 0.5318,
+          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho metal, thrash y este artista es uno de sus favoritos."
+        },
+        "country_affinity": {
+          "score": 0.9423,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        }
+      },
+      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí. 5 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, sdecandelario…",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 47458,
+        "name": "Reign in Blood",
+        "year": 1986,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 697
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 708
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 21
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 37
+        },
+        {
+          "username": "EliasJ72",
           "scrobbles": 2
         }
       ]
     },
     {
-      "rank": 26,
+      "rank": 31,
       "artist": {
-        "id": 2314,
-        "name": "Antimatter",
+        "id": 33624,
+        "name": "The Black Crowes",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "blues rock",
+          "classic rock",
+          "hard rock",
+          "jam band"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6104,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.4597,
+          "explanation": "GabredMared descubrió este artista poco después de empezar con Neutral Milk Hotel, que tú también escuchas."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. GabredMared descubrió este artista poco después de empezar con Neutral Milk Hotel, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 51441,
+        "name": "The Southern Harmony and Musical Companion",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 32,
+      "artist": {
+        "id": 35467,
+        "name": "Thelonious Monk",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "big band",
+          "jazz",
+          "free jazz",
+          "post-bop",
+          "bebop"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6066,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.5794,
+          "explanation": "Lo escuchan 7 amigo(s). sdecandelario tiene 19 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.4045,
+          "explanation": "7 de 11 del grupo lo escuchan: GabredMared, Nubis84, Rocky_stereo, alberto_gu…"
+        },
+        "genre_bridge": {
+          "score": 0.3141,
+          "explanation": "Tú y Nubis84 compartís gustos similares. Él también escucha mucho jazz piano, hard bop y este artista es uno de sus favoritos."
+        },
+        "country_affinity": {
+          "score": 0.5948,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.546,
+          "explanation": "GabredMared descubrió este artista poco después de empezar con Neutral Milk Hotel, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.1844,
+          "explanation": "Después de su fase con Marissa Nadler, sdecandelario descubrió este artista — y tú también escuchas Marissa Nadler."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 54680,
+        "name": "Monk In Tokyo",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 19
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 12
+        },
+        {
+          "username": "GabredMared",
+          "scrobbles": 18
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 22
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 19
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "artist": {
+        "id": 40025,
+        "name": "tricot",
+        "country": "JP",
+        "formed_year": null,
+        "genres": [
+          "alternative rock",
+          "j-rock",
+          "math rock",
+          "indie",
+          "japanese"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6056,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.7755,
+          "explanation": "Lo escuchan 8 amigo(s). verygooood tiene 323 scrobbles y es tu perfil más similar (12% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.8254,
+          "explanation": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…"
+        },
+        "trending_group": {
+          "score": 0.1779,
+          "explanation": "Lonsonxd está obsesionado últimamente: 8 scrobbles en las últimas 4 semanas (×8.0 su media habitual)."
+        }
+      },
+      "explanation_short": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84… Lo escuchan 8 amigo(s). verygooood tiene 323 scrobbles y es tu perfil más similar (12% compatibilidad).",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 60967,
+        "name": "T H E",
+        "year": 2013,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "verygooood",
+          "scrobbles": 323
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 34
+        },
+        {
+          "username": "GabredMared",
+          "scrobbles": 72
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 98
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 8
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "artist": {
+        "id": 5559,
+        "name": "Cake",
+        "country": null,
+        "formed_year": null,
+        "genres": [
+          "chillwave",
+          "lo-fi",
+          "hip hop",
+          "instrumental",
+          "lo-fi hip hop"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.6052,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.443,
+          "explanation": "sdecandelario descubrió este artista poco después de empezar con Marissa Nadler, que tú también escuchas."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. sdecandelario descubrió este artista poco después de empezar con Marissa Nadler, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 8517,
+        "name": "Fashion Nugget",
+        "year": 1996,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 35,
+      "artist": {
+        "id": 18754,
+        "name": "Kreator",
+        "country": "DE",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "metal",
+          "death metal",
+          "hard rock",
+          "heavy metal"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5994,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6732,
+          "explanation": "Lo escuchan 6 amigo(s). sdecandelario tiene 1129 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.355,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 14 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.8254,
+          "explanation": "6 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, paqueradejere…"
+        },
+        "genre_bridge": {
+          "score": 0.6178,
+          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho metal, thrash y este artista es uno de sus favoritos."
+        },
+        "taste_inheritance": {
+          "score": 0.1635,
+          "explanation": "Después de su fase con David Bowie, Lonsonxd descubrió este artista — y tú también escuchas David Bowie."
+        }
+      },
+      "explanation_short": "6 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, paqueradejere… Lo escuchan 6 amigo(s). sdecandelario tiene 1129 scrobbles y es tu perfil más similar (17% compatibilidad).",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 28716,
+        "name": "Outcast",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 1129
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 468
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 75
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 14
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 1
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "artist": {
+        "id": 27972,
+        "name": "Rachel Platten",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "pop",
+          "indie pop",
+          "indie",
+          "singer-songwriter",
+          "female vocalists"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5986,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "anti_bubble": {
+          "score": 0.4797,
+          "explanation": "Solo GabredMared escucha este artista en todo el grupo. Encaja con tu gusto: pop, female vocalists, indie pop."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Solo GabredMared escucha este artista en todo el grupo. Encaja con tu gusto: pop, female vocalists, indie pop.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 42850,
+        "name": "Wildfire",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 37,
+      "artist": {
+        "id": 13480,
+        "name": "Glasvegas",
         "country": "GB",
         "formed_year": null,
         "genres": [
           "alternative rock",
+          "rock",
+          "pop rock",
+          "indie rock",
+          "psychedelic rock"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5966,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.5515,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Spoon, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.1825,
+          "explanation": "Después de su fase con Interpol, sdecandelario descubrió este artista — y tú también escuchas Interpol."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Nubis84 descubrió este artista poco después de empezar con Spoon, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 20583,
+        "name": "Glasvegas",
+        "year": 2009,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 38,
+      "artist": {
+        "id": 16406,
+        "name": "Jarabe de Palo",
+        "country": "ES",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "pop rock",
+          "latin",
+          "pop",
+          "spanish"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5962,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6624,
+          "explanation": "Lo escuchan 8 amigo(s). Nubis84 tiene 54 scrobbles y es tu perfil más similar (18% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.584,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 54 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.7047,
+          "explanation": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84…"
+        },
+        "trending_group": {
+          "score": 0.1588,
+          "explanation": "Nubis84 está obsesionado últimamente: 7 scrobbles en las últimas 4 semanas (×7.0 su media habitual)."
+        },
+        "discovery_chain": {
+          "score": 0.4935,
+          "explanation": "paqueradejere descubrió este artista poco después de empezar con Muse, que tú también escuchas."
+        }
+      },
+      "explanation_short": "8 de 11 del grupo lo escuchan: EliasJ72, GabredMared, Lonsonxd, Nubis84… Lo escuchan 8 amigo(s). Nubis84 tiene 54 scrobbles y es tu perfil más similar (18% compatibilidad).",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 25146,
+        "name": "La Flaca",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "Nubis84",
+          "scrobbles": 54
+        },
+        {
+          "username": "GabredMared",
+          "scrobbles": 95
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 147
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 9
+        },
+        {
+          "username": "Rocky_stereo",
+          "scrobbles": 10
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "artist": {
+        "id": 18068,
+        "name": "Katatonia",
+        "country": "SE",
+        "formed_year": null,
+        "genres": [
+          "alternative metal",
+          "metal",
+          "doom metal",
+          "gothic metal",
+          "progressive metal"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5935,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6448,
+          "explanation": "Lo escuchan 6 amigo(s). sdecandelario tiene 170 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.5741,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 51 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.7761,
+          "explanation": "6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, paqueradejere, sdecandelario…"
+        },
+        "genre_bridge": {
+          "score": 0.2728,
+          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho metal, death-doom metal y este artista es uno de sus favoritos."
+        },
+        "taste_inheritance": {
+          "score": 0.4135,
+          "explanation": "Después de su fase con Interpol, sdecandelario descubrió este artista — y tú también escuchas Interpol."
+        }
+      },
+      "explanation_short": "6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, paqueradejere, sdecandelario… Lo escuchan 6 amigo(s). sdecandelario tiene 170 scrobbles y es tu perfil más similar (17% compatibilidad).",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 27579,
+        "name": "Last Fair Deal Gone Down",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 170
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 51
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 257
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 13
+        },
+        {
+          "username": "BipolarMuzik",
+          "scrobbles": 774
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "artist": {
+        "id": 13819,
+        "name": "Grave Pleasures",
+        "country": "FI",
+        "formed_year": null,
+        "genres": [
+          "post-punk",
+          "deathrock"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5933,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "anti_bubble": {
+          "score": 0.4643,
+          "explanation": "Solo sdecandelario escucha este artista en todo el grupo. Encaja con tu gusto: post-punk."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Solo sdecandelario escucha este artista en todo el grupo. Encaja con tu gusto: post-punk.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 21187,
+        "name": "Motherblood",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 41,
+      "artist": {
+        "id": 20739,
+        "name": "Loudness",
+        "country": null,
+        "formed_year": null,
+        "genres": [
+          "metal",
+          "hard rock",
+          "heavy metal",
+          "japanese",
+          "j-metal"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5925,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "taste_inheritance": {
+          "score": 0.3123,
+          "explanation": "Después de su fase con Interpol, sdecandelario descubrió este artista — y tú también escuchas Interpol."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Después de su fase con Interpol, sdecandelario descubrió este artista — y tú también escuchas Interpol.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 31640,
+        "name": "Lightning Strikes",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 42,
+      "artist": {
+        "id": 6388,
+        "name": "Cheryl Lynn",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "disco",
+          "soul",
+          "contemporary r&b",
+          "funk",
+          "boogie"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5896,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "discovery_chain": {
+          "score": 0.3928,
+          "explanation": "alberto_gu descubrió este artista poco después de empezar con Moby, que tú también escuchas."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. alberto_gu descubrió este artista poco después de empezar con Moby, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 9839,
+        "name": "The Best Of Cheryl Lynn: Got To Be Real",
+        "year": null,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": []
+    },
+    {
+      "rank": 43,
+      "artist": {
+        "id": 19788,
+        "name": "Les Discrets",
+        "country": "FR",
+        "formed_year": 2003,
+        "genres": [
+          "post-punk",
+          "folk",
+          "post-rock",
+          "shoegaze",
+          "blackgaze"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5867,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.6285,
+          "explanation": "Lo escuchan 6 amigo(s). sdecandelario tiene 82 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.5636,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 48 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.5319,
+          "explanation": "6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, paqueradejere…"
+        },
+        "decade_explorer": {
+          "score": 0.3499,
+          "explanation": "El 14% de tus escuchas son de artistas de los 2000s. Este es de esa época."
+        },
+        "discovery_chain": {
+          "score": 0.4257,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Oneohtrix Point Never, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.5179,
+          "explanation": "Después de su fase con Interpol, sdecandelario descubrió este artista — y tú también escuchas Interpol."
+        }
+      },
+      "explanation_short": "Lo escuchan 6 amigo(s). sdecandelario tiene 82 scrobbles y es tu perfil más similar (17% compatibilidad). Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 48 scrobbles de este artista.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 30177,
+        "name": "Septembre et ses dernières pensées",
+        "year": 2010,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 82
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 48
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 75
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 87
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 10
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "artist": {
+        "id": 4379,
+        "name": "Blackfield",
+        "country": "GB",
+        "formed_year": null,
+        "genres": [
+          "alternative rock",
+          "rock",
+          "art rock",
           "progressive rock"
         ],
         "cover_url": null,
@@ -1514,42 +2712,148 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6559,
-      "confidence": "high",
+      "final_score": 0.5867,
+      "confidence": "medium",
       "category": "adventurous",
       "engines": {
-        "musical_twin": {
-          "score": 0.6248,
-          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 91 scrobbles de este artista."
+        "collab_direct": {
+          "score": 0.4969,
+          "explanation": "Lo escuchan 4 amigo(s). Nubis84 tiene 534 scrobbles y es tu perfil más similar (18% compatibilidad)."
         },
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+        "musical_twin": {
+          "score": 0.9849,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 534 scrobbles de este artista."
+        },
+        "taste_inheritance": {
+          "score": 0.2152,
+          "explanation": "Después de su fase con The National, Nubis84 descubrió este artista — y tú también escuchas The National."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello. Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 91 scrobbles de este artista.",
+      "explanation_short": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 534 scrobbles de este artista. Lo escuchan 4 amigo(s). Nubis84 tiene 534 scrobbles y es tu perfil más similar (18% compatibilidad).",
       "explanation_full": null,
       "recommended_album": {
-        "id": 3179,
-        "name": "Planetary Confinement",
+        "id": 6634,
+        "name": "Open Mind: The Best of Blackfield",
         "year": null,
         "reason": "El álbum mejor valorado"
       },
-      "friends_who_listen": []
+      "friends_who_listen": [
+        {
+          "username": "Nubis84",
+          "scrobbles": 534
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 38
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 70
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 34
+        }
+      ]
     },
     {
-      "rank": 27,
+      "rank": 45,
       "artist": {
-        "id": 18419,
-        "name": "Killswitch Engage",
+        "id": 17409,
+        "name": "Journey",
         "country": "US",
+        "formed_year": 1973,
+        "genres": [
+          "rock",
+          "pop rock",
+          "progressive rock",
+          "classic rock",
+          "hard rock"
+        ],
+        "cover_url": "https://i.scdn.co/image/ab6761610000e5ebe848dfb35ea4969099662dfd",
+        "spotify_url": "https://open.spotify.com/artist/0rvjqX7ttXeg3mTy8Xscbt",
+        "youtube_url": null,
+        "lastfm_url": "https://www.last.fm/music/Journey",
+        "bandcamp_url": "https://thesunsjourneythroughthenight.bandcamp.com",
+        "rym_url": null
+      },
+      "final_score": 0.5865,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.5083,
+          "explanation": "Lo escuchan 5 amigo(s). sdecandelario tiene 60 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.5406,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 42 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.4534,
+          "explanation": "5 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, alberto_gu, paqueradejere…"
+        },
+        "genre_bridge": {
+          "score": 0.1685,
+          "explanation": "Tú y Lonsonxd compartís gustos similares. Él también escucha mucho hard-rock, progressive rock y este artista es uno de sus favoritos."
+        },
+        "country_affinity": {
+          "score": 0.7447,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        },
+        "taste_inheritance": {
+          "score": 0.1825,
+          "explanation": "Después de su fase con Interpol, Nubis84 descubrió este artista — y tú también escuchas Interpol."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 26543,
+        "name": "Escape",
+        "year": 2006,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 60
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 42
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 206
+        },
+        {
+          "username": "alberto_gu",
+          "scrobbles": 9
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 6
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "artist": {
+        "id": 8846,
+        "name": "Deep Purple",
+        "country": "GB",
         "formed_year": null,
         "genres": [
-          "alternative metal",
-          "metal",
-          "metalcore",
-          "melodic metalcore",
-          "hardcore"
+          "rock",
+          "progressive rock",
+          "blues rock",
+          "classic rock",
+          "hard rock"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -1558,27 +2862,367 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5864,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
-        "country_affinity": {
-          "score": 1.0,
-          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        "collab_direct": {
+          "score": 0.6787,
+          "explanation": "Lo escuchan 6 amigo(s). sdecandelario tiene 476 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.7631,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 151 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.7132,
+          "explanation": "6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, paqueradejere…"
+        },
+        "genre_bridge": {
+          "score": 0.1485,
+          "explanation": "Tú y sdecandelario compartís gustos similares. Él también escucha mucho hard rock, heavy metal y este artista es uno de sus favoritos."
+        },
+        "trending_group": {
+          "score": 0.1052,
+          "explanation": "Lonsonxd está obsesionado últimamente: 16 scrobbles en las últimas 4 semanas (×4.7 su media habitual)."
+        },
+        "discovery_chain": {
+          "score": 0.3865,
+          "explanation": "Nubis84 descubrió este artista poco después de empezar con Coldplay, que tú también escuchas."
         }
       },
-      "explanation_short": "El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_short": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 151 scrobbles de este artista. 6 de 11 del grupo lo escuchan: Lonsonxd, Nubis84, Rocky_stereo, paqueradejere…",
       "explanation_full": null,
       "recommended_album": {
-        "id": 28113,
-        "name": "Killswitch Engage [Special Edition]",
-        "year": null,
+        "id": 13452,
+        "name": "Machine Head",
+        "year": 1972,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 476
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 151
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 240
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 8
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 2
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "artist": {
+        "id": 22773,
+        "name": "Meshuggah",
+        "country": "SE",
+        "formed_year": null,
+        "genres": [
+          "metal",
+          "death metal",
+          "progressive metal",
+          "djent",
+          "thrash metal"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5846,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.5138,
+          "explanation": "Lo escuchan 6 amigo(s). Lonsonxd tiene 720 scrobbles y es tu perfil más similar (10% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.704,
+          "explanation": "6 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, paqueradejere…"
+        },
+        "genre_bridge": {
+          "score": 0.484,
+          "explanation": "Tú y Lonsonxd compartís gustos similares. Él también escucha mucho metal, progressive-metal y este artista es uno de sus favoritos."
+        },
+        "discovery_chain": {
+          "score": 0.6868,
+          "explanation": "sdecandelario descubrió este artista poco después de empezar con Grimes, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.3873,
+          "explanation": "Después de su fase con Interpol, Lonsonxd descubrió este artista — y tú también escuchas Interpol."
+        }
+      },
+      "explanation_short": "6 de 11 del grupo lo escuchan: EliasJ72, Lonsonxd, Nubis84, paqueradejere… sdecandelario descubrió este artista poco después de empezar con Grimes, que tú también escuchas.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 34514,
+        "name": "Chaosphere",
+        "year": 1998,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 720
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 38
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 5
+        },
+        {
+          "username": "paqueradejere",
+          "scrobbles": 16
+        },
+        {
+          "username": "EliasJ72",
+          "scrobbles": 12
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "artist": {
+        "id": 33264,
+        "name": "Temple of the Dog",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "alternative rock",
+          "rock",
+          "hard rock",
+          "alternative",
+          "grunge"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5842,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.4551,
+          "explanation": "Lo escuchan 6 amigo(s). Lonsonxd tiene 265 scrobbles y es tu perfil más similar (10% compatibilidad)."
+        },
+        "group_consensus": {
+          "score": 0.5484,
+          "explanation": "6 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, Rocky_stereo…"
+        },
+        "country_affinity": {
+          "score": 0.7491,
+          "explanation": "El 39% de tus escuchas son de artistas de US. Este también es de allí."
+        },
+        "discovery_chain": {
+          "score": 0.9631,
+          "explanation": "sdecandelario descubrió este artista poco después de empezar con Editors, que tú también escuchas."
+        },
+        "taste_inheritance": {
+          "score": 0.2397,
+          "explanation": "Después de su fase con The Flaming Lips, Lonsonxd descubrió este artista — y tú también escuchas The Flaming Lips."
+        }
+      },
+      "explanation_short": "sdecandelario descubrió este artista poco después de empezar con Editors, que tú también escuchas. El 39% de tus escuchas son de artistas de US. Este también es de allí.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 50900,
+        "name": "Temple of the Dog",
+        "year": 1991,
+        "reason": "El álbum mejor valorado"
+      },
+      "friends_who_listen": [
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 265
+        },
+        {
+          "username": "GabredMared",
+          "scrobbles": 29
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 8
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 30
+        },
+        {
+          "username": "sdecandelario",
+          "scrobbles": 1
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "artist": {
+        "id": 42496,
+        "name": "Extremoduro",
+        "country": null,
+        "formed_year": null,
+        "genres": [],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.582,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "collab_direct": {
+          "score": 0.4886,
+          "explanation": "Lo escuchan 5 amigo(s). sdecandelario tiene 75 scrobbles y es tu perfil más similar (17% compatibilidad)."
+        },
+        "musical_twin": {
+          "score": 0.5741,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 51 scrobbles de este artista."
+        },
+        "group_consensus": {
+          "score": 0.442,
+          "explanation": "5 de 11 del grupo lo escuchan: GabredMared, Lonsonxd, Nubis84, sdecandelario…"
+        },
+        "trending_group": {
+          "score": 0.7864,
+          "explanation": "Nubis84 está obsesionado últimamente: 12 scrobbles en las últimas 4 semanas (×12.0 su media habitual)."
+        },
+        "sync_listen": {
+          "score": 0.6804,
+          "explanation": "3 amigos (sdecandelario, Lonsonxd, Nubis84) descubrieron este artista al mismo tiempo — tendencia compartida del grupo."
+        }
+      },
+      "explanation_short": "Nubis84 está obsesionado últimamente: 12 scrobbles en las últimas 4 semanas (×12.0 su media habitual). 3 amigos (sdecandelario, Lonsonxd, Nubis84) descubrieron este artista al mismo tiempo — tendencia compartida del grupo.",
+      "explanation_full": null,
+      "recommended_album": null,
+      "friends_who_listen": [
+        {
+          "username": "sdecandelario",
+          "scrobbles": 75
+        },
+        {
+          "username": "Nubis84",
+          "scrobbles": 51
+        },
+        {
+          "username": "Lonsonxd",
+          "scrobbles": 166
+        },
+        {
+          "username": "GabredMared",
+          "scrobbles": 3
+        },
+        {
+          "username": "verygooood",
+          "scrobbles": 3
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "artist": {
+        "id": 35271,
+        "name": "The United States of America",
+        "country": "US",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "art rock",
+          "electronic",
+          "experimental",
+          "experimental rock"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5793,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "musical_twin": {
+          "score": 0.5903,
+          "explanation": "Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 56 scrobbles de este artista."
+        },
+        "label_curator": {
+          "score": 1.0,
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
+        }
+      },
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello. Tu gemelo musical es Nubis84 (18% compatibilidad). Tiene 56 scrobbles de este artista.",
+      "explanation_full": null,
+      "recommended_album": null,
+      "friends_who_listen": []
+    },
+    {
+      "rank": 51,
+      "artist": {
+        "id": 18073,
+        "name": "Kate Havnevik",
+        "country": "NO",
+        "formed_year": null,
+        "genres": [
+          "rock",
+          "electronic",
+          "alternative",
+          "norwegian",
+          "alternative pop"
+        ],
+        "cover_url": null,
+        "spotify_url": null,
+        "youtube_url": null,
+        "lastfm_url": null,
+        "bandcamp_url": null,
+        "rym_url": null
+      },
+      "final_score": 0.5783,
+      "confidence": "medium",
+      "category": "adventurous",
+      "engines": {
+        "anti_bubble": {
+          "score": 1.0,
+          "explanation": "Solo BipolarMuzik escucha este artista en todo el grupo. Encaja con tu gusto: female vocalists, electronic, singer-songwriter."
+        }
+      },
+      "explanation_short": "Solo BipolarMuzik escucha este artista en todo el grupo. Encaja con tu gusto: female vocalists, electronic, singer-songwriter.",
+      "explanation_full": null,
+      "recommended_album": {
+        "id": 27612,
+        "name": "&I",
+        "year": 2015,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": []
     },
     {
-      "rank": 28,
+      "rank": 52,
       "artist": {
         "id": 19343,
         "name": "Lana Del Rey",
@@ -1598,889 +3242,39 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "deep_discography": {
           "score": 1.0,
-          "explanation": "Ya escuchas a este artista pero no has tocado «Norman Fucking Rockwell!» (None), muy escuchado por tus amigos."
+          "explanation": "Ya escuchas a este artista pero no has tocado «Norman Fucking Rockwell!» (2019), muy escuchado por tus amigos."
         }
       },
-      "explanation_short": "Ya escuchas a este artista pero no has tocado «Norman Fucking Rockwell!» (None), muy escuchado por tus amigos.",
+      "explanation_short": "Ya escuchas a este artista pero no has tocado «Norman Fucking Rockwell!» (2019), muy escuchado por tus amigos.",
       "explanation_full": null,
       "recommended_album": {
         "id": 29580,
         "name": "Norman Fucking Rockwell!",
-        "year": null,
-        "cover": null,
+        "year": 2019,
+        "cover": "https://dn710306.ca.archive.org/0/items/mbid-e759b293-5a6f-48cc-808f-38f0b977e00c/mbid-e759b293-5a6f-48cc-808f-38f0b977e00c-23717138029.jpg",
         "reason": "Álbum favorito de tus amigos que no has explorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 29,
-      "artist": {
-        "id": 167,
-        "name": "0171",
-        "country": "GB",
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": null,
-      "friends_who_listen": []
-    },
-    {
-      "rank": 30,
-      "artist": {
-        "id": 183,
-        "name": "1 800 PAIN",
-        "country": null,
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 79,
-        "name": "Their Money Is Your Money",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 31,
-      "artist": {
-        "id": 187,
-        "name": "10 000 Russos",
-        "country": "PT",
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": null,
-      "friends_who_listen": []
-    },
-    {
-      "rank": 32,
-      "artist": {
-        "id": 202,
-        "name": "1000mods",
-        "country": "GR",
-        "formed_year": null,
-        "genres": [
-          "doom metal",
-          "psychedelic",
-          "desert rock",
-          "stoner metal",
-          "stoner rock"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 100,
-        "name": "Super Van Vacation",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 33,
-      "artist": {
-        "id": 280,
-        "name": "2 Mello",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "hip hop"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 161,
-        "name": "Superliminal: The Lo-Fi Mix",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 34,
-      "artist": {
-        "id": 399,
-        "name": "50 cent sonnerie",
-        "country": null,
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 279,
-        "name": "free ringtones album",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 35,
-      "artist": {
-        "id": 463,
-        "name": "90sFlav",
-        "country": null,
-        "formed_year": null,
-        "genres": [
-          "lo-fi",
-          "russia",
-          "instrumental",
-          "instrumental hip-hop",
-          "beats"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 363,
-        "name": "Collection",
-        "year": 2018,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 36,
-      "artist": {
-        "id": 493,
-        "name": "A Constant Knowledge of Death",
-        "country": "US",
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 389,
-        "name": "Dissecting a One-Winged Bird",
-        "year": 2023,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 37,
-      "artist": {
-        "id": 544,
-        "name": "A Sunny Day in Glasgow",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "indie rock",
-          "dream pop",
-          "shoegaze",
-          "leftfield"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 482,
-        "name": "Scribble Mural Comic Journal",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 38,
-      "artist": {
-        "id": 610,
-        "name": "AERO GROS M",
-        "country": "US",
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 601,
-        "name": "Tu Novio Es Una Telaraña",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 39,
-      "artist": {
-        "id": 615,
-        "name": "AGUSFORTNITE2008",
-        "country": "AR",
-        "formed_year": null,
-        "genres": [
-          "_listen"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 641,
-        "name": "MURIO LA MUSICA",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 40,
-      "artist": {
-        "id": 688,
-        "name": "AWOLNATION",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "alternative rock",
-          "pop rock"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 695,
-        "name": "Megalithic Symphony",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 41,
-      "artist": {
-        "id": 706,
-        "name": "Aaron Dilloway",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "noise",
-          "drone",
-          "industrial",
-          "harsh noise",
-          "musique concrète"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 714,
-        "name": "Modern Jester",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 42,
-      "artist": {
-        "id": 768,
-        "name": "Aborted Tortoise",
-        "country": "AU",
-        "formed_year": null,
-        "genres": [
-          "garage punk",
-          "surf rock"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": null,
-      "friends_who_listen": []
-    },
-    {
-      "rank": 43,
-      "artist": {
-        "id": 779,
-        "name": "Absofacto",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "art pop",
-          "experimental",
-          "indie rock",
-          "trip hop",
-          "alternative pop"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": null,
-      "friends_who_listen": []
-    },
-    {
-      "rank": 44,
-      "artist": {
-        "id": 790,
-        "name": "Abstract Void",
-        "country": null,
-        "formed_year": null,
-        "genres": [
-          "synthwave",
-          "atmospheric black metal",
-          "blackgaze"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 797,
-        "name": "Into the Blue",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 45,
-      "artist": {
-        "id": 796,
-        "name": "Abu Lahab",
-        "country": "MA",
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 803,
-        "name": "We Beheld the Last Contraction of the Seraph",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 46,
-      "artist": {
-        "id": 854,
-        "name": "Acouga",
-        "country": "ES",
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": null,
-      "friends_who_listen": []
-    },
-    {
-      "rank": 47,
-      "artist": {
-        "id": 880,
-        "name": "Ada Rook",
-        "country": "CA",
-        "formed_year": null,
-        "genres": [
-          "experimental",
-          "punk",
-          "ambient",
-          "hardcore punk",
-          "industrial"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 934,
-        "name": "UGLY DEATH NO REDEMPTION ANGEL CURSE I LOVE YOU",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 48,
-      "artist": {
-        "id": 923,
-        "name": "Aditus",
-        "country": "VE",
-        "formed_year": null,
-        "genres": [
-          "progressive rock"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 985,
-        "name": "A Través De La Ventana",
-        "year": 1977,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 49,
-      "artist": {
-        "id": 1041,
-        "name": "After Earth",
-        "country": "SE",
-        "formed_year": null,
-        "genres": [
-          "melodic death metal"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 1129,
-        "name": "The Rarity of Reason",
-        "year": null,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 50,
-      "artist": {
-        "id": 1162,
-        "name": "Airs",
-        "country": "US",
-        "formed_year": null,
-        "genres": [
-          "black metal",
-          "post-rock",
-          "shoegaze"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 1361,
-        "name": "Gloomlights",
-        "year": 2011,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 51,
-      "artist": {
-        "id": 1306,
-        "name": "Alberto Rigoni",
-        "country": "IT",
-        "formed_year": null,
-        "genres": [],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 1577,
-        "name": "EvoRevolution",
-        "year": 2018,
-        "reason": "El álbum mejor valorado"
-      },
-      "friends_who_listen": []
-    },
-    {
-      "rank": 52,
-      "artist": {
-        "id": 1331,
-        "name": "Alec Holowka",
-        "country": "CA",
-        "formed_year": null,
-        "genres": [
-          "soundtrack"
-        ],
-        "cover_url": null,
-        "spotify_url": null,
-        "youtube_url": null,
-        "lastfm_url": null,
-        "bandcamp_url": null,
-        "rym_url": null
-      },
-      "final_score": 0.6364,
-      "confidence": "medium",
-      "category": "adventurous",
-      "engines": {
-        "label_curator": {
-          "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
-        }
-      },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
-      "explanation_full": null,
-      "recommended_album": {
-        "id": 1636,
-        "name": "Night in the Woods (Original Soundtrack, Vol. 1) [At the End of Everything]",
-        "year": null,
-        "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": []
     },
     {
       "rank": 53,
       "artist": {
-        "id": 1371,
-        "name": "Alessandro Cortini",
-        "country": "IT",
+        "id": 313,
+        "name": "24kGoldn",
+        "country": "US",
         "formed_year": null,
         "genres": [
-          "electronic",
-          "ambient",
-          "dark ambient",
-          "drone",
-          "industrial"
+          "hip hop",
+          "cloud rap",
+          "trap",
+          "lo-fi hip hop",
+          "pop rap"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -2489,21 +3283,21 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
       "explanation_full": null,
       "recommended_album": {
-        "id": 1683,
-        "name": "SCURO CHIARO",
-        "year": null,
+        "id": 194,
+        "name": "El Dorado",
+        "year": 2021,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": []
@@ -2511,13 +3305,16 @@
     {
       "rank": 54,
       "artist": {
-        "id": 1379,
-        "name": "Alex",
-        "country": null,
+        "id": 883,
+        "name": "Adam & The Ants",
+        "country": "GB",
         "formed_year": null,
         "genres": [
-          "composer",
-          "film composer"
+          "rock",
+          "pop",
+          "new wave",
+          "post-punk",
+          "punk"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -2526,21 +3323,21 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
       "explanation_full": null,
       "recommended_album": {
-        "id": 1706,
-        "name": "NOW YOU KNOW MY NAME",
-        "year": null,
+        "id": 938,
+        "name": "Kings Of The Wild Frontier",
+        "year": 1980,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": []
@@ -2548,14 +3345,16 @@
     {
       "rank": 55,
       "artist": {
-        "id": 1438,
-        "name": "Alex Yoder",
+        "id": 1208,
+        "name": "Al Di Meola",
         "country": "US",
-        "formed_year": null,
+        "formed_year": 1954,
         "genres": [
-          "vgm",
-          "video game music",
-          "united states"
+          "jazz",
+          "new age",
+          "instrumental",
+          "jazz fusion",
+          "fusion"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -2564,21 +3363,21 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
       "explanation_full": null,
       "recommended_album": {
-        "id": 1767,
-        "name": "Crawl (Original Soundtrack)",
-        "year": 2017,
+        "id": 1425,
+        "name": "Elegant Gypsy",
+        "year": 1997,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": []
@@ -2586,12 +3385,16 @@
     {
       "rank": 56,
       "artist": {
-        "id": 1451,
-        "name": "Alexander Nakarada",
-        "country": "NO",
+        "id": 1341,
+        "name": "Alejandro Fernández",
+        "country": "MX",
         "formed_year": null,
         "genres": [
-          "production music"
+          "pop rock",
+          "latin",
+          "pop",
+          "latin pop",
+          "ballad"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -2600,21 +3403,21 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
       "explanation_full": null,
       "recommended_album": {
-        "id": 1777,
-        "name": "Fantasy Fair",
-        "year": 2021,
+        "id": 1646,
+        "name": "Lo Esencial De Alejandro Fernández",
+        "year": null,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": []
@@ -2622,16 +3425,11 @@
     {
       "rank": 57,
       "artist": {
-        "id": 1482,
-        "name": "Alfa Mist",
-        "country": "GB",
+        "id": 1781,
+        "name": "Amaury Pérez",
+        "country": "CU",
         "formed_year": null,
-        "genres": [
-          "jazz",
-          "hip hop",
-          "jazz fusion",
-          "nu jazz"
-        ],
+        "genres": [],
         "cover_url": null,
         "spotify_url": null,
         "youtube_url": null,
@@ -2639,20 +3437,20 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
       "explanation_full": null,
       "recommended_album": {
-        "id": 1806,
-        "name": "Structuralism",
+        "id": 2278,
+        "name": "No Lo Van a Impedir",
         "year": null,
         "reason": "El álbum mejor valorado"
       },
@@ -2661,15 +3459,16 @@
     {
       "rank": 58,
       "artist": {
-        "id": 1524,
-        "name": "Alice Longyu Gao",
-        "country": "US",
-        "formed_year": null,
+        "id": 1997,
+        "name": "Andreas Vollenweider",
+        "country": "CH",
+        "formed_year": 1953,
         "genres": [
-          "pop",
-          "dance",
-          "hyperpop",
-          "edm"
+          "jazz",
+          "electronic",
+          "folk",
+          "ambient",
+          "new age"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -2678,29 +3477,36 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
       "explanation_full": null,
-      "recommended_album": null,
+      "recommended_album": {
+        "id": 2676,
+        "name": "Caverna Magica (...Under The Tree - In The Cave...)",
+        "year": 1983,
+        "reason": "El álbum mejor valorado"
+      },
       "friends_who_listen": []
     },
     {
       "rank": 59,
       "artist": {
-        "id": 1526,
-        "name": "Alice Phoebe Lou",
-        "country": "ZA",
+        "id": 2632,
+        "name": "Art Tatum",
+        "country": "US",
         "formed_year": null,
         "genres": [
-          "singer-songwriter"
+          "jazz",
+          "swing",
+          "stride"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -2709,21 +3515,21 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
       "explanation_full": null,
       "recommended_album": {
-        "id": 1899,
-        "name": "Glow",
-        "year": 2021,
+        "id": 3779,
+        "name": "Piano Starts Here",
+        "year": null,
         "reason": "El álbum mejor valorado"
       },
       "friends_who_listen": []
@@ -2731,16 +3537,13 @@
     {
       "rank": 60,
       "artist": {
-        "id": 1608,
-        "name": "All Them Witches",
+        "id": 2673,
+        "name": "Arturo Sandoval",
         "country": "US",
         "formed_year": null,
         "genres": [
-          "rock",
-          "psychedelic rock",
-          "blues rock",
-          "jam band",
-          "psychedelic"
+          "jazz",
+          "latin jazz"
         ],
         "cover_url": null,
         "spotify_url": null,
@@ -2749,20 +3552,20 @@
         "bandcamp_url": null,
         "rym_url": null
       },
-      "final_score": 0.6364,
+      "final_score": 0.5783,
       "confidence": "medium",
       "category": "adventurous",
       "engines": {
         "label_curator": {
           "score": 1.0,
-          "explanation": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello."
+          "explanation": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello."
         }
       },
-      "explanation_short": "Escuchas 222 artista(s) del sello [no label]. Este es otro artista del mismo sello.",
+      "explanation_short": "Escuchas 105 artista(s) del sello Columbia. Este es otro artista del mismo sello.",
       "explanation_full": null,
       "recommended_album": {
-        "id": 2035,
-        "name": "Lightning at the Door",
+        "id": 3820,
+        "name": "Trumpet Evolution",
         "year": null,
         "reason": "El álbum mejor valorado"
       },
@@ -2771,31 +3574,35 @@
   ],
   "engine_stats": {
     "collab_direct": {
-      "candidates": 19246,
+      "candidates": 18077,
       "active": true
     },
     "musical_twin": {
-      "candidates": 4987,
+      "candidates": 4441,
       "active": true
     },
     "anti_bubble": {
-      "candidates": 4841,
+      "candidates": 4577,
       "active": true
     },
     "group_consensus": {
-      "candidates": 384,
+      "candidates": 245,
       "active": true
     },
     "genre_bridge": {
-      "candidates": 7323,
+      "candidates": 7023,
+      "active": true
+    },
+    "decade_explorer": {
+      "candidates": 180,
       "active": true
     },
     "country_affinity": {
-      "candidates": 8063,
+      "candidates": 6970,
       "active": true
     },
     "trending_group": {
-      "candidates": 840,
+      "candidates": 751,
       "active": true
     },
     "deep_discography": {
@@ -2803,13 +3610,20 @@
       "active": true
     },
     "label_curator": {
-      "candidates": 1245,
+      "candidates": 204,
       "active": true
     },
-    "decade_explorer": {
-      "candidates": 0,
-      "active": false,
-      "reason": "Sin datos o no implementado"
+    "discovery_chain": {
+      "candidates": 8554,
+      "active": true
+    },
+    "taste_inheritance": {
+      "candidates": 9317,
+      "active": true
+    },
+    "sync_listen": {
+      "candidates": 22,
+      "active": true
     },
     "shared_producers": {
       "candidates": 0,

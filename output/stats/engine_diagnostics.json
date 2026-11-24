@@ -1,33 +1,37 @@
 {
-  "generated_at": "2026-03-19T14:52:23.715614Z",
+  "generated_at": "2026-03-19T18:18:24.481495Z",
   "engine_stats": {
     "EliasJ72": {
       "collab_direct": {
-        "candidates": 21625,
+        "candidates": 21246,
         "active": true
       },
       "musical_twin": {
-        "candidates": 2134,
+        "candidates": 2002,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5484,
+        "candidates": 5473,
         "active": true
       },
       "group_consensus": {
-        "candidates": 966,
+        "candidates": 857,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 10365,
+        "candidates": 10254,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 297,
         "active": true
       },
       "country_affinity": {
-        "candidates": 7861,
+        "candidates": 7002,
         "active": true
       },
       "trending_group": {
-        "candidates": 1059,
+        "candidates": 1005,
         "active": true
       },
       "deep_discography": {
@@ -35,13 +39,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 1170,
+        "candidates": 283,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 8517,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 9250,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 47,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -56,31 +67,35 @@
     },
     "Frikomid": {
       "collab_direct": {
-        "candidates": 19246,
+        "candidates": 18077,
         "active": true
       },
       "musical_twin": {
-        "candidates": 4987,
+        "candidates": 4441,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 4841,
+        "candidates": 4577,
         "active": true
       },
       "group_consensus": {
-        "candidates": 384,
+        "candidates": 245,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 7323,
+        "candidates": 7023,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 180,
         "active": true
       },
       "country_affinity": {
-        "candidates": 8063,
+        "candidates": 6970,
         "active": true
       },
       "trending_group": {
-        "candidates": 840,
+        "candidates": 751,
         "active": true
       },
       "deep_discography": {
@@ -88,13 +103,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 1245,
+        "candidates": 204,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 8554,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 9317,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 22,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -109,31 +131,35 @@
     },
     "GabredMared": {
       "collab_direct": {
-        "candidates": 21360,
+        "candidates": 20957,
         "active": true
       },
       "musical_twin": {
-        "candidates": 3046,
+        "candidates": 2881,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5353,
+        "candidates": 5358,
         "active": true
       },
       "group_consensus": {
-        "candidates": 766,
+        "candidates": 690,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 10087,
+        "candidates": 10150,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 315,
         "active": true
       },
       "country_affinity": {
-        "candidates": 8956,
+        "candidates": 8672,
         "active": true
       },
       "trending_group": {
-        "candidates": 963,
+        "candidates": 897,
         "active": true
       },
       "deep_discography": {
@@ -141,13 +167,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 1914,
+        "candidates": 648,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 10671,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 11781,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 37,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -162,31 +195,35 @@
     },
     "Lonsonxd": {
       "collab_direct": {
-        "candidates": 20070,
+        "candidates": 18711,
         "active": true
       },
       "musical_twin": {
-        "candidates": 5301,
+        "candidates": 4653,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5396,
+        "candidates": 5161,
         "active": true
       },
       "group_consensus": {
-        "candidates": 660,
+        "candidates": 449,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 9881,
+        "candidates": 9302,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 261,
         "active": true
       },
       "country_affinity": {
-        "candidates": 8274,
+        "candidates": 7142,
         "active": true
       },
       "trending_group": {
-        "candidates": 812,
+        "candidates": 712,
         "active": true
       },
       "deep_discography": {
@@ -194,13 +231,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 1172,
+        "candidates": 45,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 8737,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 8848,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 35,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -215,31 +259,35 @@
     },
     "Nubis84": {
       "collab_direct": {
-        "candidates": 18548,
+        "candidates": 16402,
         "active": true
       },
       "musical_twin": {
-        "candidates": 3614,
+        "candidates": 2766,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5508,
+        "candidates": 5027,
         "active": true
       },
       "group_consensus": {
-        "candidates": 329,
+        "candidates": 128,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 9502,
+        "candidates": 8166,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 176,
         "active": true
       },
       "country_affinity": {
-        "candidates": 6624,
+        "candidates": 4989,
         "active": true
       },
       "trending_group": {
-        "candidates": 896,
+        "candidates": 722,
         "active": true
       },
       "deep_discography": {
@@ -247,13 +295,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 1294,
+        "candidates": 139,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 6452,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 7786,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 25,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -268,31 +323,35 @@
     },
     "Rocky_stereo": {
       "collab_direct": {
-        "candidates": 21063,
+        "candidates": 20203,
         "active": true
       },
       "musical_twin": {
-        "candidates": 3076,
+        "candidates": 2796,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5723,
+        "candidates": 5673,
         "active": true
       },
       "group_consensus": {
-        "candidates": 762,
+        "candidates": 560,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 12341,
+        "candidates": 11910,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 285,
         "active": true
       },
       "country_affinity": {
-        "candidates": 7519,
+        "candidates": 6841,
         "active": true
       },
       "trending_group": {
-        "candidates": 904,
+        "candidates": 807,
         "active": true
       },
       "deep_discography": {
@@ -300,13 +359,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 1439,
+        "candidates": 227,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 8987,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 9208,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 47,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -321,31 +387,35 @@
     },
     "alberto_gu": {
       "collab_direct": {
-        "candidates": 19954,
+        "candidates": 19063,
         "active": true
       },
       "musical_twin": {
-        "candidates": 1892,
+        "candidates": 1656,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5490,
+        "candidates": 5390,
         "active": true
       },
       "group_consensus": {
-        "candidates": 668,
+        "candidates": 443,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 10848,
+        "candidates": 10480,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 273,
         "active": true
       },
       "country_affinity": {
-        "candidates": 7529,
+        "candidates": 6878,
         "active": true
       },
       "trending_group": {
-        "candidates": 941,
+        "candidates": 832,
         "active": true
       },
       "deep_discography": {
@@ -353,13 +423,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 243,
+        "candidates": 215,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 9177,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 10018,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 37,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -374,31 +451,35 @@
     },
     "paqueradejere": {
       "collab_direct": {
-        "candidates": 20536,
+        "candidates": 19717,
         "active": true
       },
       "musical_twin": {
-        "candidates": 5596,
+        "candidates": 5149,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5246,
+        "candidates": 5151,
         "active": true
       },
       "group_consensus": {
-        "candidates": 761,
+        "candidates": 598,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 11832,
+        "candidates": 11174,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 64,
         "active": true
       },
       "country_affinity": {
-        "candidates": 8067,
+        "candidates": 7136,
         "active": true
       },
       "trending_group": {
-        "candidates": 1017,
+        "candidates": 932,
         "active": true
       },
       "deep_discography": {
@@ -406,13 +487,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 279,
+        "candidates": 253,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 9279,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 9153,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 51,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -427,42 +515,54 @@
     },
     "sdecandelario": {
       "collab_direct": {
-        "candidates": 16433,
+        "candidates": 14472,
         "active": true
       },
       "musical_twin": {
-        "candidates": 4768,
+        "candidates": 3890,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 4008,
+        "candidates": 3475,
         "active": true
       },
       "group_consensus": {
-        "candidates": 369,
+        "candidates": 213,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 5216,
+        "candidates": 4673,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 127,
         "active": true
       },
       "country_affinity": {
-        "candidates": 7356,
+        "candidates": 4624,
         "active": true
       },
       "trending_group": {
-        "candidates": 749,
+        "candidates": 648,
         "active": true
       },
       "deep_discography": {
         "candidates": 48,
         "active": true
       },
-      "label_curator": {
-        "candidates": 786,
+      "discovery_chain": {
+        "candidates": 5062,
         "active": true
       },
-      "decade_explorer": {
+      "taste_inheritance": {
+        "candidates": 6075,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 42,
+        "active": true
+      },
+      "label_curator": {
         "candidates": 0,
         "active": false,
         "reason": "Sin datos o no implementado"
@@ -480,31 +580,35 @@
     },
     "BipolarMuzik": {
       "collab_direct": {
-        "candidates": 21897,
+        "candidates": 21722,
         "active": true
       },
       "musical_twin": {
-        "candidates": 3632,
+        "candidates": 3550,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5376,
+        "candidates": 5489,
         "active": true
       },
       "group_consensus": {
-        "candidates": 1096,
+        "candidates": 1038,
         "active": true
       },
       "genre_bridge": {
         "candidates": 5278,
         "active": true
       },
+      "decade_explorer": {
+        "candidates": 348,
+        "active": true
+      },
       "country_affinity": {
-        "candidates": 8326,
+        "candidates": 8182,
         "active": true
       },
       "trending_group": {
-        "candidates": 1134,
+        "candidates": 1103,
         "active": true
       },
       "deep_discography": {
@@ -512,13 +616,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 504,
+        "candidates": 483,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 3307,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 3625,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 64,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,
@@ -533,31 +644,35 @@
     },
     "verygooood": {
       "collab_direct": {
-        "candidates": 20004,
+        "candidates": 19007,
         "active": true
       },
       "musical_twin": {
-        "candidates": 1887,
+        "candidates": 1554,
         "active": true
       },
       "anti_bubble": {
-        "candidates": 5990,
+        "candidates": 5895,
         "active": true
       },
       "group_consensus": {
-        "candidates": 623,
+        "candidates": 414,
         "active": true
       },
       "genre_bridge": {
-        "candidates": 10274,
+        "candidates": 9911,
+        "active": true
+      },
+      "decade_explorer": {
+        "candidates": 263,
         "active": true
       },
       "country_affinity": {
-        "candidates": 7091,
+        "candidates": 6502,
         "active": true
       },
       "trending_group": {
-        "candidates": 963,
+        "candidates": 824,
         "active": true
       },
       "deep_discography": {
@@ -565,13 +680,20 @@
         "active": true
       },
       "label_curator": {
-        "candidates": 1533,
+        "candidates": 253,
         "active": true
       },
-      "decade_explorer": {
-        "candidates": 0,
-        "active": false,
-        "reason": "Sin datos o no implementado"
+      "discovery_chain": {
+        "candidates": 11319,
+        "active": true
+      },
+      "taste_inheritance": {
+        "candidates": 10591,
+        "active": true
+      },
+      "sync_listen": {
+        "candidates": 29,
+        "active": true
       },
       "shared_producers": {
         "candidates": 0,

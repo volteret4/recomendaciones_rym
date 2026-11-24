@@ -9,133 +9,137 @@
   "genre_distribution": [
     {
       "genre": "hip hop",
-      "weight": 0.0593,
+      "weight": 0.0527,
       "score": 17911
     },
     {
+      "genre": "hip-hop",
+      "weight": 0.042,
+      "score": 14281
+    },
+    {
       "genre": "experimental",
-      "weight": 0.0471,
+      "weight": 0.0419,
       "score": 14217
     },
     {
       "genre": "experimental hip hop",
-      "weight": 0.0456,
+      "weight": 0.0405,
       "score": 13773
     },
     {
       "genre": "electronic",
-      "weight": 0.0373,
-      "score": 11262
+      "weight": 0.0338,
+      "score": 11488
     },
     {
-      "genre": "hip-hop",
-      "weight": 0.0312,
-      "score": 9436
+      "genre": "rap",
+      "weight": 0.0303,
+      "score": 10302
+    },
+    {
+      "genre": "experimental hip-hop",
+      "weight": 0.0274,
+      "score": 9309
     },
     {
       "genre": "glitch hop",
-      "weight": 0.0263,
+      "weight": 0.0234,
       "score": 7948
     },
     {
       "genre": "industrial hip hop",
-      "weight": 0.0239,
+      "weight": 0.0213,
       "score": 7229
     },
     {
-      "genre": "rap",
-      "weight": 0.0189,
-      "score": 5702
+      "genre": "expérimental",
+      "weight": 0.0179,
+      "score": 6072
     },
     {
       "genre": "industrial",
-      "weight": 0.0183,
+      "weight": 0.0163,
       "score": 5525
     },
     {
       "genre": "hardcore hip hop",
-      "weight": 0.0177,
+      "weight": 0.0157,
       "score": 5338
     },
     {
       "genre": "cloud rap",
-      "weight": 0.0168,
+      "weight": 0.015,
       "score": 5085
     },
     {
       "genre": "noise",
-      "weight": 0.0168,
-      "score": 5073
+      "weight": 0.0149,
+      "score": 5074
     },
     {
       "genre": "punk",
-      "weight": 0.0164,
+      "weight": 0.0146,
       "score": 4962
     },
     {
       "genre": "trap",
-      "weight": 0.0158,
+      "weight": 0.014,
       "score": 4770
     },
     {
+      "genre": "glitch",
+      "weight": 0.0138,
+      "score": 4671
+    },
+    {
       "genre": "rock",
-      "weight": 0.015,
-      "score": 4541
+      "weight": 0.0134,
+      "score": 4565
     },
     {
       "genre": "west coast hip hop",
-      "weight": 0.0146,
+      "weight": 0.013,
       "score": 4403
     },
     {
       "genre": "digital hardcore",
-      "weight": 0.0142,
+      "weight": 0.0126,
       "score": 4275
-    },
-    {
-      "genre": "alternative r&b",
-      "weight": 0.0134,
-      "score": 4058
-    },
-    {
-      "genre": "glitch",
-      "weight": 0.0127,
-      "score": 3845
-    },
-    {
-      "genre": "punk rap",
-      "weight": 0.0113,
-      "score": 3404
     }
   ],
   "decade_distribution": [
     {
-      "decade": "Pre-60s",
-      "weight": 0.5745
+      "decade": "2010s",
+      "weight": 0.3449
     },
     {
-      "decade": "2010s",
-      "weight": 0.1816
+      "decade": "Pre-60s",
+      "weight": 0.2733
     },
     {
       "decade": "2020s",
-      "weight": 0.1571
+      "weight": 0.2253
     },
     {
       "decade": "2000s",
-      "weight": 0.0441
+      "weight": 0.0723
     },
     {
       "decade": "1990s",
-      "weight": 0.0393
+      "weight": 0.0711
     },
     {
       "decade": "1980s",
-      "weight": 0.0028
+      "weight": 0.0076
+    },
+    {
+      "decade": "1970s",
+      "weight": 0.0032
     },
     {
       "decade": "1960s",
-      "weight": 0.0006
+      "weight": 0.0024
     }
   ],
   "country_distribution": [
@@ -182,11 +186,6 @@
   ],
   "top_labels": [
     {
-      "label": "[no label]",
-      "artists": 142,
-      "scrobbles": 5226
-    },
-    {
       "label": "Columbia",
       "artists": 19,
       "scrobbles": 452
@@ -194,7 +193,7 @@
     {
       "label": "Warp",
       "artists": 12,
-      "scrobbles": 258
+      "scrobbles": 261
     },
     {
       "label": "Atlantic",
@@ -255,6 +254,11 @@
       "label": "Rough Trade",
       "artists": 6,
       "scrobbles": 300
+    },
+    {
+      "label": "Polydor",
+      "artists": 6,
+      "scrobbles": 81
     }
   ],
   "musical_twin": "Rocky_stereo",
@@ -503,5 +507,5 @@
       "scrobbles_since": 1
     }
   ],
-  "generated_at": "2026-03-19T14:52:15.589981Z"
+  "generated_at": "2026-03-19T18:18:14.151714Z"
 }

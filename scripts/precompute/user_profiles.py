@@ -119,15 +119,18 @@ def _country_distribution(conn, tbl: str) -> list[dict]:
 
 
 def _top_labels(conn, tbl: str) -> list[dict]:
+    from scripts.utils.constants import INVALID_LABELS
+    placeholders = ','.join('?' * len(INVALID_LABELS))
     rows = conn.execute(f'''
         SELECT al.label, COUNT(DISTINCT s.artist_id) AS artists, COUNT(*) AS scrobbles
         FROM {tbl} s
         JOIN albums al ON al.id = s.album_id
         WHERE al.label IS NOT NULL AND al.label != '' AND s.album_id IS NOT NULL
+          AND al.label NOT IN ({placeholders})
         GROUP BY al.label
         ORDER BY artists DESC, scrobbles DESC
         LIMIT 15
-    ''').fetchall()
+    ''', list(INVALID_LABELS)).fetchall()
 
     return [
         {'label': r['label'], 'artists': r['artists'], 'scrobbles': r['scrobbles']}

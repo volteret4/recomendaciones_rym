@@ -9,137 +9,137 @@
   "genre_distribution": [
     {
       "genre": "hip hop",
-      "weight": 0.0425,
+      "weight": 0.0398,
       "score": 21300
     },
     {
       "genre": "rock",
-      "weight": 0.0342,
-      "score": 17143
+      "weight": 0.0323,
+      "score": 17285
     },
     {
       "genre": "pop",
-      "weight": 0.028,
-      "score": 14013
+      "weight": 0.0262,
+      "score": 14030
     },
     {
       "genre": "alternative rock",
-      "weight": 0.0264,
-      "score": 13226
+      "weight": 0.0247,
+      "score": 13235
     },
     {
       "genre": "alternative",
       "weight": 0.0215,
-      "score": 10758
-    },
-    {
-      "genre": "electronic",
-      "weight": 0.0209,
-      "score": 10470
-    },
-    {
-      "genre": "indie rock",
-      "weight": 0.0209,
-      "score": 10448
+      "score": 11524
     },
     {
       "genre": "hip-hop",
-      "weight": 0.0192,
-      "score": 9599
+      "weight": 0.0212,
+      "score": 11353
+    },
+    {
+      "genre": "electronic",
+      "weight": 0.02,
+      "score": 10689
+    },
+    {
+      "genre": "indie rock",
+      "weight": 0.0195,
+      "score": 10448
     },
     {
       "genre": "indie",
-      "weight": 0.0191,
-      "score": 9590
-    },
-    {
-      "genre": "trap",
-      "weight": 0.019,
-      "score": 9495
+      "weight": 0.0189,
+      "score": 10122
     },
     {
       "genre": "rap",
-      "weight": 0.0166,
-      "score": 8315
+      "weight": 0.0187,
+      "score": 9991
+    },
+    {
+      "genre": "trap",
+      "weight": 0.0178,
+      "score": 9495
     },
     {
       "genre": "latin",
-      "weight": 0.0155,
-      "score": 7751
+      "weight": 0.0145,
+      "score": 7768
     },
     {
       "genre": "hardcore hip hop",
-      "weight": 0.0129,
+      "weight": 0.0121,
       "score": 6474
     },
     {
       "genre": "experimental",
-      "weight": 0.0127,
+      "weight": 0.0119,
       "score": 6374
     },
     {
       "genre": "pop rock",
-      "weight": 0.0125,
+      "weight": 0.0117,
       "score": 6272
     },
     {
       "genre": "post-punk",
-      "weight": 0.0123,
-      "score": 6154
+      "weight": 0.0115,
+      "score": 6162
     },
     {
       "genre": "pop rap",
-      "weight": 0.012,
+      "weight": 0.0112,
       "score": 5994
     },
     {
       "genre": "southern hip hop",
-      "weight": 0.0117,
+      "weight": 0.011,
       "score": 5867
     },
     {
       "genre": "indie pop",
-      "weight": 0.0106,
+      "weight": 0.0099,
       "score": 5305
     },
     {
       "genre": "new wave",
-      "weight": 0.0106,
+      "weight": 0.0099,
       "score": 5288
     }
   ],
   "decade_distribution": [
     {
-      "decade": "Pre-60s",
-      "weight": 0.6305
+      "decade": "2010s",
+      "weight": 0.2609
     },
     {
-      "decade": "2010s",
-      "weight": 0.1252
+      "decade": "Pre-60s",
+      "weight": 0.2549
     },
     {
       "decade": "2000s",
-      "weight": 0.1169
+      "weight": 0.2027
     },
     {
       "decade": "1990s",
-      "weight": 0.071
-    },
-    {
-      "decade": "2020s",
-      "weight": 0.0287
+      "weight": 0.1354
     },
     {
       "decade": "1980s",
-      "weight": 0.0176
+      "weight": 0.0596
+    },
+    {
+      "decade": "2020s",
+      "weight": 0.0493
     },
     {
       "decade": "1970s",
-      "weight": 0.0082
+      "weight": 0.0252
     },
     {
       "decade": "1960s",
-      "weight": 0.0018
+      "weight": 0.012
     }
   ],
   "country_distribution": [
@@ -185,11 +185,6 @@
     }
   ],
   "top_labels": [
-    {
-      "label": "[no label]",
-      "artists": 48,
-      "scrobbles": 1337
-    },
     {
       "label": "Columbia",
       "artists": 45,
@@ -248,7 +243,7 @@
     {
       "label": "Domino",
       "artists": 17,
-      "scrobbles": 473
+      "scrobbles": 497
     },
     {
       "label": "Capitol Records",
@@ -259,6 +254,11 @@
       "label": "Sony Music | Latin",
       "artists": 17,
       "scrobbles": 317
+    },
+    {
+      "label": "Island",
+      "artists": 15,
+      "scrobbles": 931
     }
   ],
   "musical_twin": "Rocky_stereo",
@@ -507,5 +507,5 @@
       "scrobbles_since": 1
     }
   ],
-  "generated_at": "2026-03-19T14:52:20.507467Z"
+  "generated_at": "2026-03-19T18:18:20.454883Z"
 }

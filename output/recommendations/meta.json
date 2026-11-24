@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-03-19T14:52:23.715443Z",
+  "generated_at": "2026-03-19T18:18:24.481241Z",
   "users": [
     "EliasJ72",
     "Frikomid",
@@ -27,6 +27,9 @@
     "deep_discography",
     "label_curator",
     "shared_producers",
-    "rating_curator"
+    "rating_curator",
+    "discovery_chain",
+    "taste_inheritance",
+    "sync_listen"
   ]
 }

@@ -72,6 +72,24 @@ def get_artist_genres_bulk(conn: sqlite3.Connection) -> dict[int, list[tuple[str
     return result
 
 
+def get_user_first_listens(conn: sqlite3.Connection, users: list[tuple[int, str]]) -> dict[str, dict[int, int]]:
+    """
+    Carga first_timestamp de user_first_artist_listen para todos los usuarios.
+    Devuelve {username: {artist_id: first_timestamp}}.
+    """
+    result: dict[str, dict[int, int]] = {}
+    uid_to_name = {uid: uname for uid, uname in users}
+    rows = conn.execute(
+        'SELECT user_id, artist_id, first_timestamp FROM user_first_artist_listen'
+    ).fetchall()
+    for r in rows:
+        uname = uid_to_name.get(r['user_id'])
+        if uname is None:
+            continue
+        result.setdefault(uname, {})[r['artist_id']] = r['first_timestamp']
+    return result
+
+
 def get_recent_scrobbles(conn: sqlite3.Connection, username: str, since_ts: int) -> list[dict]:
     """Scrobbles más recientes que since_ts."""
     tbl = scrobble_table(username)

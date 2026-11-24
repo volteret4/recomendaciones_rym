@@ -8,138 +8,138 @@
   "adopter_type": "follower",
   "genre_distribution": [
     {
-      "genre": "electronic",
-      "weight": 0.0418,
-      "score": 71794
+      "genre": "indie",
+      "weight": 0.0394,
+      "score": 74392
     },
     {
-      "genre": "indie",
-      "weight": 0.0404,
-      "score": 69457
+      "genre": "electronic",
+      "weight": 0.0386,
+      "score": 72861
     },
     {
       "genre": "indie rock",
-      "weight": 0.0357,
+      "weight": 0.0325,
       "score": 61387
     },
     {
       "genre": "pop",
-      "weight": 0.0332,
-      "score": 57042
+      "weight": 0.0302,
+      "score": 57051
     },
     {
       "genre": "rock",
-      "weight": 0.032,
-      "score": 55063
-    },
-    {
-      "genre": "alternative rock",
-      "weight": 0.0264,
-      "score": 45419
+      "weight": 0.0292,
+      "score": 55136
     },
     {
       "genre": "alternative",
-      "weight": 0.0256,
-      "score": 43966
+      "weight": 0.0258,
+      "score": 48784
+    },
+    {
+      "genre": "alternative rock",
+      "weight": 0.0241,
+      "score": 45425
     },
     {
       "genre": "indie pop",
-      "weight": 0.0256,
+      "weight": 0.0233,
       "score": 43918
     },
     {
       "genre": "experimental",
-      "weight": 0.0212,
+      "weight": 0.0193,
       "score": 36367
     },
     {
       "genre": "art pop",
-      "weight": 0.0207,
+      "weight": 0.0188,
       "score": 35536
     },
     {
       "genre": "singer-songwriter",
-      "weight": 0.0205,
+      "weight": 0.0186,
       "score": 35158
     },
     {
       "genre": "dream pop",
-      "weight": 0.0195,
+      "weight": 0.0177,
       "score": 33475
     },
     {
       "genre": "synth-pop",
-      "weight": 0.0186,
-      "score": 31973
+      "weight": 0.0169,
+      "score": 31978
     },
     {
       "genre": "female vocalists",
-      "weight": 0.0185,
+      "weight": 0.0168,
       "score": 31702
     },
     {
       "genre": "electropop",
-      "weight": 0.0151,
+      "weight": 0.0137,
       "score": 25884
     },
     {
       "genre": "pop rock",
-      "weight": 0.0136,
+      "weight": 0.0124,
       "score": 23371
     },
     {
       "genre": "electronica",
-      "weight": 0.0133,
+      "weight": 0.0121,
       "score": 22887
     },
     {
-      "genre": "ambient",
-      "weight": 0.0128,
-      "score": 22004
+      "genre": "folk",
+      "weight": 0.0119,
+      "score": 22474
     },
     {
-      "genre": "folk",
-      "weight": 0.0125,
-      "score": 21411
+      "genre": "ambient",
+      "weight": 0.0119,
+      "score": 22431
     },
     {
       "genre": "neo-psychedelia",
-      "weight": 0.012,
+      "weight": 0.0109,
       "score": 20596
     }
   ],
   "decade_distribution": [
     {
       "decade": "Pre-60s",
-      "weight": 0.6125
+      "weight": 0.4114
     },
     {
       "decade": "2010s",
-      "weight": 0.1974
+      "weight": 0.2842
     },
     {
       "decade": "2020s",
-      "weight": 0.0955
+      "weight": 0.1233
     },
     {
       "decade": "2000s",
-      "weight": 0.0646
+      "weight": 0.1032
     },
     {
       "decade": "1990s",
-      "weight": 0.0181
+      "weight": 0.0485
     },
     {
       "decade": "1980s",
-      "weight": 0.0068
+      "weight": 0.0151
     },
     {
       "decade": "1970s",
-      "weight": 0.0042
+      "weight": 0.0108
     },
     {
       "decade": "1960s",
-      "weight": 0.0009
+      "weight": 0.0034
     }
   ],
   "country_distribution": [
@@ -186,14 +186,9 @@
   ],
   "top_labels": [
     {
-      "label": "[no label]",
-      "artists": 222,
-      "scrobbles": 3115
-    },
-    {
       "label": "Columbia",
       "artists": 105,
-      "scrobbles": 3569
+      "scrobbles": 3694
     },
     {
       "label": "Polydor",
@@ -203,7 +198,7 @@
     {
       "label": "Domino",
       "artists": 55,
-      "scrobbles": 5195
+      "scrobbles": 5234
     },
     {
       "label": "Island",
@@ -259,6 +254,11 @@
       "label": "Warp",
       "artists": 31,
       "scrobbles": 2631
+    },
+    {
+      "label": "Mute",
+      "artists": 31,
+      "scrobbles": 1366
     }
   ],
   "musical_twin": "Nubis84",
@@ -507,5 +507,5 @@
       "scrobbles_since": 12
     }
   ],
-  "generated_at": "2026-03-19T14:52:16.562611Z"
+  "generated_at": "2026-03-19T18:18:15.357231Z"
 }
