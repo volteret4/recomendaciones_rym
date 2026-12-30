@@ -1,5 +1,37 @@
 # MusicCircle — Sistema de Recomendación Musical para Grupo de Amigos
 
+Recomendaciones de discos y artistas para un grupo de amigos, a partir de lo que escucha cada uno en Last.fm.
+
+**[Instalación](#instalación)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/recomendaciones_rym/)
+
+## Instalación
+
+```bash
+git clone https://github.com/volteret4/recomendaciones_rym.git && cd recomendaciones_rym
+```
+
+```bash
+pip install numpy scipy networkx python-louvain gensim requests
+```
+
+Necesita una base SQLite con las escuchas del grupo; su esquema está en `schema_lastfm_cache_rym_new_normalized.sql`.
+
+## Uso
+
+**Versión pública:** <https://volteret4.github.io/recomendaciones_rym/>.
+
+Para generar las recomendaciones y ver la web en local:
+
+```bash
+python3 scripts/generate_recommendations.py
+```
+
+```bash
+python3 -m http.server 8000 --directory docs
+```
+
+El resto de este documento es la especificación del sistema; no todo está implementado.
+
 ## Visión General
 
 Aplicación web que genera recomendaciones musicales personalizadas para un grupo de amigos, basándose en sus historiales de escucha de Last.fm (scrobbles) almacenados en una base de datos SQLite. La aplicación combina **42 motores de recomendación** diferentes que cruzan datos internos del grupo, APIs externas y análisis de patrones temporales.
